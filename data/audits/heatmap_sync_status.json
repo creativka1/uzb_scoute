@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-11-29T10:52:12.324612+00:00",
+  "generatedAt": "2026-11-30T12:07:01.050913+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 394,
+  "totalCachedHeatmaps": 406,
   "savedSamples": [
     {
       "eventId": 14606888,
-      "playerId": 280647,
-      "player": "Dzhamaldin Khodzhaniyazov",
-      "team": "Surkhon Termez",
-      "broadPosition": "D",
-      "points": 96,
-      "medianX": 37.0,
-      "medianY": 71.0
+      "playerId": 1121180,
+      "player": "Abubakr Rizo Turdialiev",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 64,
+      "medianX": 34.0,
+      "medianY": 40.0
     },
     {
       "eventId": 14606888,
-      "playerId": 1201279,
-      "player": "Sunnatilla Poyonov",
-      "team": "Surkhon Termez",
-      "broadPosition": "D",
-      "points": 78,
+      "playerId": 1191859,
+      "player": "Bekjon Rahmatov",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 66,
+      "medianX": 39.0,
+      "medianY": 67.0
+    },
+    {
+      "eventId": 14606888,
+      "playerId": 794334,
+      "player": "Doniyorjon Narzullaev",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 24,
+      "medianX": 56.0,
+      "medianY": 24.0
+    },
+    {
+      "eventId": 14606888,
+      "playerId": 2209432,
+      "player": "Islomjon Kenjaboev",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 29,
+      "medianX": 48.0,
+      "medianY": 39.0
+    },
+    {
+      "eventId": 14606888,
+      "playerId": 2048167,
+      "player": "Diyorbek Asomiddinov",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 48,
+      "medianX": 56.0,
+      "medianY": 85.0
+    },
+    {
+      "eventId": 14606888,
+      "playerId": 1121901,
+      "player": "Pulatkhozha Kholdorkhonov",
+      "team": "PFC Shurtan",
+      "broadPosition": "F",
+      "points": 47,
       "medianX": 58.0,
+      "medianY": 53.0
+    },
+    {
+      "eventId": 14606887,
+      "playerId": 1034834,
+      "player": "Ikhtiyor Toshpulatov",
+      "team": "PFK Xorazm",
+      "broadPosition": "D",
+      "points": 69,
+      "medianX": 49.0,
+      "medianY": 14.0
+    },
+    {
+      "eventId": 14606887,
+      "playerId": 796348,
+      "player": "Abbos Otakhonov",
+      "team": "PFK Xorazm",
+      "broadPosition": "D",
+      "points": 29,
+      "medianX": 34.0,
+      "medianY": 44.0
+    },
+    {
+      "eventId": 14606887,
+      "playerId": 322025,
+      "player": "Vladimir Bubanja",
+      "team": "PFK Xorazm",
+      "broadPosition": "D",
+      "points": 65,
+      "medianX": 38.0,
+      "medianY": 70.0
+    },
+    {
+      "eventId": 14606887,
+      "playerId": 1033933,
+      "player": "Abror Khusinov",
+      "team": "PFK Xorazm",
+      "broadPosition": "D",
+      "points": 69,
+      "medianX": 52.0,
       "medianY": 89.0
     },
     {
-      "eventId": 14606888,
-      "playerId": 1597255,
-      "player": "Bekhruz Karimov",
-      "team": "Surkhon Termez",
+      "eventId": 14606887,
+      "playerId": 1199039,
+      "player": "Diyor Ortikboev",
+      "team": "PFK Xorazm",
       "broadPosition": "M",
-      "points": 75,
-      "medianX": 64.0,
-      "medianY": 19.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1396630,
-      "player": "Nodirbek Abdikhalikov",
-      "team": "Surkhon Termez",
-      "broadPosition": "M",
-      "points": 67,
-      "medianX": 54.0,
-      "medianY": 36.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1090960,
-      "player": "Bekhzod Shamsiev",
-      "team": "Surkhon Termez",
-      "broadPosition": "M",
-      "points": 82,
+      "points": 81,
       "medianX": 56.0,
-      "medianY": 51.0
+      "medianY": 58.0
     },
     {
-      "eventId": 14606888,
-      "playerId": 1474946,
-      "player": "Asadbek Karimov",
-      "team": "Surkhon Termez",
+      "eventId": 14606887,
+      "playerId": 794972,
+      "player": "Iskandar Shaykulov",
+      "team": "PFK Xorazm",
       "broadPosition": "M",
-      "points": 35,
-      "medianX": 79.0,
-      "medianY": 76.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1033793,
-      "player": "Mukhammad-Ali Abdurakhmonov",
-      "team": "Surkhon Termez",
-      "broadPosition": "F",
-      "points": 40,
-      "medianX": 74.0,
-      "medianY": 54.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1201277,
-      "player": "Rustam Turdimurodov",
-      "team": "Surkhon Termez",
-      "broadPosition": "F",
-      "points": 73,
-      "medianX": 74.0,
-      "medianY": 47.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1115843,
-      "player": "Sardor Sadulloev",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 69,
-      "medianX": 27.0,
-      "medianY": 15.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 2010024,
-      "player": "Ulugbek Khudoyberdiev",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 77,
-      "medianX": 23.0,
-      "medianY": 25.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1881777,
-      "player": "Azizbek  Pirmukhamedov",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 69,
-      "medianX": 30.0,
-      "medianY": 76.0
-    },
-    {
-      "eventId": 14606888,
-      "playerId": 1034843,
-      "player": "Abror Toshkuziev",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 84,
-      "medianX": 36.0,
-      "medianY": 90.0
+      "points": 57,
+      "medianX": 53.0,
+      "medianY": 63.0
     }
   ]
 }
