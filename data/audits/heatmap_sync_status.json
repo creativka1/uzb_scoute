@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-01T19:48:12.503218+00:00",
+  "generatedAt": "2026-12-03T00:55:51.524245+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 418,
+  "totalCachedHeatmaps": 430,
   "savedSamples": [
     {
       "eventId": 14606887,
-      "playerId": 1032812,
-      "player": "Sunnatilla Abdullazhonov",
-      "team": "PFK Xorazm",
-      "broadPosition": "M",
-      "points": 50,
-      "medianX": 78.0,
-      "medianY": 83.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1877845,
-      "player": "Khazrat Tursunkulov",
-      "team": "PFK Xorazm",
-      "broadPosition": "M",
-      "points": 55,
-      "medianX": 71.0,
-      "medianY": 49.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1475007,
-      "player": "Rustamzhon Abdukhamidov",
-      "team": "PFK Xorazm",
-      "broadPosition": "M",
-      "points": 70,
-      "medianX": 78.0,
-      "medianY": 87.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1188516,
-      "player": "Temur Ismoilov",
-      "team": "PFK Xorazm",
+      "playerId": 886122,
+      "player": "Rubin Hebaj",
+      "team": "FC Sogdiana Jizzakh",
       "broadPosition": "F",
-      "points": 46,
-      "medianX": 67.0,
+      "points": 30,
+      "medianX": 55.0,
       "medianY": 50.0
     },
     {
       "eventId": 14606887,
-      "playerId": 1035576,
-      "player": "Oybek Nurmatov",
+      "playerId": 573710,
+      "player": "Ljupche Doriev",
       "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "D",
-      "points": 64,
-      "medianX": 43.0,
-      "medianY": 13.0
+      "broadPosition": "F",
+      "points": 42,
+      "medianX": 67.0,
+      "medianY": 83.0
     },
     {
-      "eventId": 14606887,
-      "playerId": 871694,
-      "player": "Islomzhon Kobilov",
-      "team": "FC Sogdiana Jizzakh",
+      "eventId": 14606889,
+      "playerId": 858363,
+      "player": "Dušan Mijić",
+      "team": "PFK Qizilqum",
       "broadPosition": "D",
-      "points": 92,
+      "points": 54,
+      "medianX": 34.0,
+      "medianY": 14.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 787890,
+      "player": "Asror Gafurov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 43,
+      "medianX": 27.0,
+      "medianY": 26.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1493144,
+      "player": "Bobqulov Bozorbek",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 30,
       "medianX": 30.0,
-      "medianY": 30.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1591528,
-      "player": "Otabek Ahadov",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "D",
-      "points": 85,
-      "medianX": 30.0,
-      "medianY": 63.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1016190,
-      "player": "Sukhrob Izzatov",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "D",
-      "points": 69,
-      "medianX": 37.0,
-      "medianY": 81.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 155784,
-      "player": "Sardor Rakhmanov",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "M",
-      "points": 67,
-      "medianX": 44.0,
-      "medianY": 38.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 871948,
-      "player": "Javokhir Kakhramonov",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "M",
-      "points": 80,
-      "medianX": 48.0,
-      "medianY": 51.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 1110945,
-      "player": "Shokhrukh Abdurakhmonov",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "M",
-      "points": 38,
-      "medianX": 48.0,
       "medianY": 48.0
     },
     {
-      "eventId": 14606887,
-      "playerId": 144308,
-      "player": "Stanislav Andreev",
-      "team": "FC Sogdiana Jizzakh",
+      "eventId": 14606889,
+      "playerId": 1121630,
+      "player": "Ilkhomzhon Vakhobov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 74,
+      "medianX": 25.0,
+      "medianY": 78.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1126645,
+      "player": "Ilkhomzhon Kenzhaev",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 23,
+      "medianX": 39.0,
+      "medianY": 86.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1035345,
+      "player": "Davron Anvarov",
+      "team": "PFK Qizilqum",
       "broadPosition": "M",
-      "points": 39,
-      "medianX": 44.0,
-      "medianY": 72.0
+      "points": 42,
+      "medianX": 46.0,
+      "medianY": 18.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1033939,
+      "player": "Farkhod Bekmuradov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "M",
+      "points": 44,
+      "medianX": 40.0,
+      "medianY": 54.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 153854,
+      "player": "Jaba Jigauri",
+      "team": "PFK Qizilqum",
+      "broadPosition": "M",
+      "points": 50,
+      "medianX": 48.0,
+      "medianY": 75.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 907419,
+      "player": "Shohruz Norkhonov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "F",
+      "points": 43,
+      "medianX": 54.0,
+      "medianY": 47.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1484961,
+      "player": "Shahzodbek Rahmatullayev",
+      "team": "PFK Qizilqum",
+      "broadPosition": "F",
+      "points": 63,
+      "medianX": 55.0,
+      "medianY": 36.0
     }
   ]
 }
