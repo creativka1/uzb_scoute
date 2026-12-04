@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-03T00:55:51.524245+00:00",
+  "generatedAt": "2026-12-04T03:30:15.101375+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 430,
+  "totalCachedHeatmaps": 442,
   "savedSamples": [
     {
-      "eventId": 14606887,
-      "playerId": 886122,
-      "player": "Rubin Hebaj",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "F",
-      "points": 30,
-      "medianX": 55.0,
-      "medianY": 50.0
-    },
-    {
-      "eventId": 14606887,
-      "playerId": 573710,
-      "player": "Ljupche Doriev",
-      "team": "FC Sogdiana Jizzakh",
-      "broadPosition": "F",
-      "points": 42,
-      "medianX": 67.0,
-      "medianY": 83.0
+      "eventId": 14606889,
+      "playerId": 1112436,
+      "player": "Sunnatillokh Khamidzhonov",
+      "team": "FC Andijon",
+      "broadPosition": "D",
+      "points": 92,
+      "medianX": 51.0,
+      "medianY": 12.0
     },
     {
       "eventId": 14606889,
-      "playerId": 858363,
-      "player": "Dušan Mijić",
-      "team": "PFK Qizilqum",
+      "playerId": 138603,
+      "player": "Krystian Nowak",
+      "team": "FC Andijon",
       "broadPosition": "D",
-      "points": 54,
-      "medianX": 34.0,
-      "medianY": 14.0
+      "points": 77,
+      "medianX": 36.0,
+      "medianY": 32.0
     },
     {
       "eventId": 14606889,
-      "playerId": 787890,
-      "player": "Asror Gafurov",
-      "team": "PFK Qizilqum",
+      "playerId": 1192590,
+      "player": "Abubakir Ashurov",
+      "team": "FC Andijon",
       "broadPosition": "D",
-      "points": 43,
-      "medianX": 27.0,
-      "medianY": 26.0
+      "points": 123,
+      "medianX": 37.0,
+      "medianY": 68.0
     },
     {
       "eventId": 14606889,
-      "playerId": 1493144,
-      "player": "Bobqulov Bozorbek",
-      "team": "PFK Qizilqum",
+      "playerId": 1112435,
+      "player": "Abduvokhid Gulomov",
+      "team": "FC Andijon",
       "broadPosition": "D",
-      "points": 30,
-      "medianX": 30.0,
+      "points": 108,
+      "medianX": 54.0,
+      "medianY": 89.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1120872,
+      "player": "Mukhammadkarim Toirov",
+      "team": "FC Andijon",
+      "broadPosition": "M",
+      "points": 84,
+      "medianX": 54.0,
       "medianY": 48.0
     },
     {
       "eventId": 14606889,
-      "playerId": 1121630,
-      "player": "Ilkhomzhon Vakhobov",
-      "team": "PFK Qizilqum",
-      "broadPosition": "D",
-      "points": 74,
-      "medianX": 25.0,
-      "medianY": 78.0
+      "playerId": 1033942,
+      "player": "Usmonali Ismonaliev",
+      "team": "FC Andijon",
+      "broadPosition": "M",
+      "points": 30,
+      "medianX": 60.0,
+      "medianY": 25.0
     },
     {
       "eventId": 14606889,
-      "playerId": 1126645,
-      "player": "Ilkhomzhon Kenzhaev",
-      "team": "PFK Qizilqum",
-      "broadPosition": "D",
-      "points": 23,
-      "medianX": 39.0,
+      "playerId": 1156416,
+      "player": "Otabek Jurakuziev",
+      "team": "FC Andijon",
+      "broadPosition": "M",
+      "points": 52,
+      "medianX": 60.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1107799,
+      "player": "Damir Temirov",
+      "team": "FC Andijon",
+      "broadPosition": "M",
+      "points": 34,
+      "medianX": 73.0,
+      "medianY": 51.0
+    },
+    {
+      "eventId": 14606889,
+      "playerId": 1156409,
+      "player": "Bektemir Abdumannonov",
+      "team": "FC Andijon",
+      "broadPosition": "M",
+      "points": 50,
+      "medianX": 70.0,
       "medianY": 86.0
     },
     {
       "eventId": 14606889,
-      "playerId": 1035345,
-      "player": "Davron Anvarov",
-      "team": "PFK Qizilqum",
-      "broadPosition": "M",
-      "points": 42,
-      "medianX": 46.0,
-      "medianY": 18.0
-    },
-    {
-      "eventId": 14606889,
-      "playerId": 1033939,
-      "player": "Farkhod Bekmuradov",
-      "team": "PFK Qizilqum",
-      "broadPosition": "M",
-      "points": 44,
-      "medianX": 40.0,
-      "medianY": 54.0
-    },
-    {
-      "eventId": 14606889,
-      "playerId": 153854,
-      "player": "Jaba Jigauri",
-      "team": "PFK Qizilqum",
-      "broadPosition": "M",
-      "points": 50,
-      "medianX": 48.0,
-      "medianY": 75.0
-    },
-    {
-      "eventId": 14606889,
-      "playerId": 907419,
-      "player": "Shohruz Norkhonov",
-      "team": "PFK Qizilqum",
+      "playerId": 1033963,
+      "player": "Doniyor Abdumannopov",
+      "team": "FC Andijon",
       "broadPosition": "F",
-      "points": 43,
+      "points": 88,
+      "medianX": 68.0,
+      "medianY": 21.0
+    },
+    {
+      "eventId": 14606886,
+      "playerId": 1191887,
+      "player": "Zafarmurod Abdurakhmatov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 110,
+      "medianX": 61.0,
+      "medianY": 19.0
+    },
+    {
+      "eventId": 14606886,
+      "playerId": 924271,
+      "player": "Igor Golban",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 70,
       "medianX": 54.0,
-      "medianY": 47.0
-    },
-    {
-      "eventId": 14606889,
-      "playerId": 1484961,
-      "player": "Shahzodbek Rahmatullayev",
-      "team": "PFK Qizilqum",
-      "broadPosition": "F",
-      "points": 63,
-      "medianX": 55.0,
-      "medianY": 36.0
+      "medianY": 32.0
     }
   ]
 }
