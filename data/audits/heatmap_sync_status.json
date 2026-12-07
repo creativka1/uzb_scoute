@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-06T10:45:57.044197+00:00",
+  "generatedAt": "2026-12-07T11:58:11.975334+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 465,
+  "totalCachedHeatmaps": 477,
   "savedSamples": [
     {
-      "eventId": 14606886,
-      "playerId": 832291,
-      "player": "Sherzod Fayziev",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "D",
-      "points": 48,
-      "medianX": 19.0,
-      "medianY": 81.0
+      "eventId": 14606884,
+      "playerId": 1474712,
+      "player": "Asadbek Rakhimjonov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 44,
+      "medianX": 43.0,
+      "medianY": 66.0
     },
     {
-      "eventId": 14606886,
-      "playerId": 1112987,
-      "player": "Samandar Ochilov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606884,
+      "playerId": 889274,
+      "player": "Imeda Ashortia",
+      "team": "FC Bunyodkor",
       "broadPosition": "M",
-      "points": 69,
-      "medianX": 34.0,
-      "medianY": 39.0
+      "points": 49,
+      "medianX": 71.0,
+      "medianY": 11.0
     },
     {
-      "eventId": 14606886,
-      "playerId": 1065491,
-      "player": "Nurzhakhon Muzaffarov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606884,
+      "playerId": 229426,
+      "player": "Temurkhuja Abdukholikov",
+      "team": "FC Bunyodkor",
       "broadPosition": "M",
-      "points": 39,
-      "medianX": 36.0,
-      "medianY": 42.0
+      "points": 46,
+      "medianX": 68.0,
+      "medianY": 65.0
     },
     {
-      "eventId": 14606886,
-      "playerId": 1188517,
-      "player": "Islom Sharipov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606884,
+      "playerId": 1157381,
+      "player": "Muzaffar Olimjonov",
+      "team": "FC Bunyodkor",
       "broadPosition": "M",
-      "points": 26,
-      "medianX": 41.0,
-      "medianY": 74.0
-    },
-    {
-      "eventId": 14606886,
-      "playerId": 1033929,
-      "player": "Ergash Ismoilov",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "M",
-      "points": 45,
-      "medianX": 23.0,
+      "points": 23,
+      "medianX": 70.0,
       "medianY": 87.0
     },
     {
-      "eventId": 14606886,
-      "playerId": 1016155,
-      "player": "Khumoyun Murtazoev",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606884,
+      "playerId": 1105243,
+      "player": "Matija Krivokapić",
+      "team": "FC Bunyodkor",
       "broadPosition": "F",
-      "points": 28,
-      "medianX": 57.0,
-      "medianY": 25.0
-    },
-    {
-      "eventId": 14606886,
-      "playerId": 2115532,
-      "player": "Nuriddin  Nuriddinov",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "F",
-      "points": 34,
-      "medianX": 43.0,
-      "medianY": 44.0
+      "points": 3,
+      "medianX": 50.0,
+      "medianY": 28.0
     },
     {
       "eventId": 14606884,
-      "playerId": 886397,
-      "player": "Nikoloz Mali",
-      "team": "FC Bunyodkor",
+      "playerId": 358864,
+      "player": "Sanjar Kodirkulov",
+      "team": "Dinamo Samarqand",
+      "broadPosition": "D",
+      "points": 85,
+      "medianX": 54.0,
+      "medianY": 20.0
+    },
+    {
+      "eventId": 14606884,
+      "playerId": 1116039,
+      "player": "Jaloliddin Jumaboyev",
+      "team": "Dinamo Samarqand",
+      "broadPosition": "D",
+      "points": 89,
+      "medianX": 37.0,
+      "medianY": 32.0
+    },
+    {
+      "eventId": 14606884,
+      "playerId": 64080,
+      "player": "Marko Stanojević",
+      "team": "Dinamo Samarqand",
+      "broadPosition": "D",
+      "points": 103,
+      "medianX": 40.0,
+      "medianY": 65.0
+    },
+    {
+      "eventId": 14606884,
+      "playerId": 1188515,
+      "player": "Makhmud Makhamadzhonov",
+      "team": "Dinamo Samarqand",
       "broadPosition": "D",
       "points": 77,
-      "medianX": 41.0,
-      "medianY": 10.0
-    },
-    {
-      "eventId": 14606884,
-      "playerId": 796350,
-      "player": "Najmiddin Normurodov",
-      "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 84,
-      "medianX": 28.0,
-      "medianY": 31.0
-    },
-    {
-      "eventId": 14606884,
-      "playerId": 878114,
-      "player": "Marko Bugarin",
-      "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 95,
-      "medianX": 28.0,
-      "medianY": 68.0
-    },
-    {
-      "eventId": 14606884,
-      "playerId": 804461,
-      "player": "Itsuki Urata",
-      "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 64,
       "medianX": 44.0,
-      "medianY": 77.0
+      "medianY": 86.0
     },
     {
       "eventId": 14606884,
-      "playerId": 1470234,
-      "player": "Azizbek Tulkunbekov",
-      "team": "FC Bunyodkor",
+      "playerId": 1501061,
+      "player": "Oybek Urmonjonov",
+      "team": "Dinamo Samarqand",
       "broadPosition": "M",
       "points": 65,
-      "medianX": 42.0,
+      "medianX": 79.0,
+      "medianY": 17.0
+    },
+    {
+      "eventId": 14606884,
+      "playerId": 949426,
+      "player": "Ratinho",
+      "team": "Dinamo Samarqand",
+      "broadPosition": "M",
+      "points": 103,
+      "medianX": 53.0,
       "medianY": 40.0
+    },
+    {
+      "eventId": 14606884,
+      "playerId": 899009,
+      "player": "Dmitri Pletnev",
+      "team": "Dinamo Samarqand",
+      "broadPosition": "M",
+      "points": 113,
+      "medianX": 56.0,
+      "medianY": 61.0
     }
   ]
 }
