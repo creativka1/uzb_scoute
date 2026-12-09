@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-08T13:36:36.211662+00:00",
+  "generatedAt": "2026-12-09T15:21:40.519529+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 489,
+  "totalCachedHeatmaps": 501,
   "savedSamples": [
     {
-      "eventId": 14606884,
-      "playerId": 1799828,
-      "player": "Bekhruzbek Oblakulov",
-      "team": "Dinamo Samarqand",
-      "broadPosition": "M",
-      "points": 41,
-      "medianX": 73.0,
-      "medianY": 82.0
-    },
-    {
-      "eventId": 14606884,
-      "playerId": 1956855,
-      "player": "Firdavs Abdurakhmonov",
-      "team": "Dinamo Samarqand",
-      "broadPosition": "F",
-      "points": 49,
-      "medianX": 74.0,
-      "medianY": 52.0
-    },
-    {
-      "eventId": 14606884,
-      "playerId": 1034641,
-      "player": "Jakhongir Abdusalomov",
-      "team": "Dinamo Samarqand",
-      "broadPosition": "F",
-      "points": 78,
-      "medianX": 69.0,
-      "medianY": 49.0
-    },
-    {
       "eventId": 14606885,
-      "playerId": 1523726,
-      "player": "Abror Karimov",
+      "playerId": 1432054,
+      "player": "Abdugafur Haydarov",
       "team": "FK Kokand 1912",
-      "broadPosition": "D",
-      "points": 36,
-      "medianX": 29.0,
-      "medianY": 25.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1109448,
-      "player": "Asliddin Toshtemirov",
-      "team": "FK Kokand 1912",
-      "broadPosition": "D",
+      "broadPosition": "F",
       "points": 44,
-      "medianX": 22.0,
-      "medianY": 45.0
+      "medianX": 70.0,
+      "medianY": 48.0
     },
     {
       "eventId": 14606885,
-      "playerId": 887462,
-      "player": "Andro Giorgadze",
-      "team": "FK Kokand 1912",
+      "playerId": 888187,
+      "player": "Khozhiakbar Alizhonov",
+      "team": "Pakhtakor Tashkent",
       "broadPosition": "D",
-      "points": 46,
-      "medianX": 32.0,
-      "medianY": 73.0
+      "points": 149,
+      "medianX": 58.0,
+      "medianY": 14.0
     },
     {
       "eventId": 14606885,
-      "playerId": 975662,
-      "player": "Alisher Salimov",
-      "team": "FK Kokand 1912",
+      "playerId": 1150051,
+      "player": "Zaid Tahseen",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "D",
+      "points": 116,
+      "medianX": 30.0,
+      "medianY": 31.0
+    },
+    {
+      "eventId": 14606885,
+      "playerId": 1156415,
+      "player": "Mukhammadkodir Khamraliev",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "D",
+      "points": 128,
+      "medianX": 31.0,
+      "medianY": 67.0
+    },
+    {
+      "eventId": 14606885,
+      "playerId": 924269,
+      "player": "Dilshod Saitov",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "D",
+      "points": 97,
+      "medianX": 39.0,
+      "medianY": 87.0
+    },
+    {
+      "eventId": 14606885,
+      "playerId": 1126177,
+      "player": "Giovino Flamarion",
+      "team": "Pakhtakor Tashkent",
       "broadPosition": "M",
-      "points": 51,
-      "medianX": 41.0,
-      "medianY": 12.0
+      "points": 64,
+      "medianX": 54.0,
+      "medianY": 61.0
     },
     {
       "eventId": 14606885,
-      "playerId": 1032799,
-      "player": "Mukhammadanas Khasanov",
-      "team": "FK Kokand 1912",
+      "playerId": 1006950,
+      "player": "Sardor Sobirkhuzhaev",
+      "team": "Pakhtakor Tashkent",
       "broadPosition": "M",
-      "points": 58,
-      "medianX": 62.0,
-      "medianY": 29.0
+      "points": 84,
+      "medianX": 44.0,
+      "medianY": 42.0
     },
     {
       "eventId": 14606885,
-      "playerId": 898565,
-      "player": "Shota Gvazava",
-      "team": "FK Kokand 1912",
+      "playerId": 1219102,
+      "player": "Ibrokhim Ibrokhimov",
+      "team": "Pakhtakor Tashkent",
       "broadPosition": "M",
-      "points": 40,
-      "medianX": 55.0,
-      "medianY": 39.0
+      "points": 73,
+      "medianX": 63.0,
+      "medianY": 38.0
     },
     {
       "eventId": 14606885,
-      "playerId": 1032797,
-      "player": "Iqboljon Malikjonov",
-      "team": "FK Kokand 1912",
-      "broadPosition": "M",
-      "points": 43,
-      "medianX": 43.0,
-      "medianY": 71.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1115842,
-      "player": "Shahzod Akramov",
-      "team": "FK Kokand 1912",
-      "broadPosition": "M",
-      "points": 46,
-      "medianX": 41.0,
-      "medianY": 85.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 2010203,
-      "player": "Javokhir Khusanov",
-      "team": "FK Kokand 1912",
+      "playerId": 971572,
+      "player": "Azizbek Turgunboev",
+      "team": "Pakhtakor Tashkent",
       "broadPosition": "F",
-      "points": 25,
-      "medianX": 52.0,
-      "medianY": 46.0
+      "points": 64,
+      "medianX": 61.0,
+      "medianY": 19.0
+    },
+    {
+      "eventId": 14606885,
+      "playerId": 537040,
+      "player": "Brayan Riascos",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "F",
+      "points": 28,
+      "medianX": 77.0,
+      "medianY": 50.0
+    },
+    {
+      "eventId": 14606885,
+      "playerId": 1034870,
+      "player": "Khozhimat Erkinov",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "F",
+      "points": 33,
+      "medianX": 47.0,
+      "medianY": 80.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 799178,
+      "player": "Marko Kolaković",
+      "team": "FC Buxoro",
+      "broadPosition": "D",
+      "points": 84,
+      "medianX": 31.0,
+      "medianY": 26.0
     }
   ]
 }
