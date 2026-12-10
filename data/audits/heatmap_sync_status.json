@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-09T15:21:40.519529+00:00",
+  "generatedAt": "2026-12-10T17:10:10.687932+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 501,
+  "totalCachedHeatmaps": 513,
   "savedSamples": [
     {
-      "eventId": 14606885,
-      "playerId": 1432054,
-      "player": "Abdugafur Haydarov",
-      "team": "FK Kokand 1912",
-      "broadPosition": "F",
-      "points": 44,
-      "medianX": 70.0,
-      "medianY": 48.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 888187,
-      "player": "Khozhiakbar Alizhonov",
-      "team": "Pakhtakor Tashkent",
+      "eventId": 14606878,
+      "playerId": 291659,
+      "player": "Frane Ikić",
+      "team": "FC Buxoro",
       "broadPosition": "D",
-      "points": 149,
-      "medianX": 58.0,
-      "medianY": 14.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1150051,
-      "player": "Zaid Tahseen",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 116,
-      "medianX": 30.0,
-      "medianY": 31.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1156415,
-      "player": "Mukhammadkodir Khamraliev",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 128,
-      "medianX": 31.0,
-      "medianY": 67.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 924269,
-      "player": "Dilshod Saitov",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 97,
-      "medianX": 39.0,
-      "medianY": 87.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1126177,
-      "player": "Giovino Flamarion",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "M",
-      "points": 64,
-      "medianX": 54.0,
-      "medianY": 61.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1006950,
-      "player": "Sardor Sobirkhuzhaev",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "M",
-      "points": 84,
-      "medianX": 44.0,
-      "medianY": 42.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1219102,
-      "player": "Ibrokhim Ibrokhimov",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "M",
-      "points": 73,
-      "medianX": 63.0,
-      "medianY": 38.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 971572,
-      "player": "Azizbek Turgunboev",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "F",
-      "points": 64,
-      "medianX": 61.0,
-      "medianY": 19.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 537040,
-      "player": "Brayan Riascos",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "F",
-      "points": 28,
-      "medianX": 77.0,
-      "medianY": 50.0
-    },
-    {
-      "eventId": 14606885,
-      "playerId": 1034870,
-      "player": "Khozhimat Erkinov",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "F",
-      "points": 33,
-      "medianX": 47.0,
-      "medianY": 80.0
+      "points": 76,
+      "medianX": 33.0,
+      "medianY": 57.0
     },
     {
       "eventId": 14606878,
-      "playerId": 799178,
-      "player": "Marko Kolaković",
+      "playerId": 136708,
+      "player": "Josip Tomašević",
       "team": "FC Buxoro",
       "broadPosition": "D",
-      "points": 84,
+      "points": 95,
+      "medianX": 40.0,
+      "medianY": 81.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1403415,
+      "player": "Izzatillo Pulatov",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 68,
+      "medianX": 54.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1516006,
+      "player": "Ravshan Khayrullaev",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 66,
+      "medianX": 53.0,
+      "medianY": 41.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 313076,
+      "player": "Frane Čirjak",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 62,
+      "medianX": 52.0,
+      "medianY": 60.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1107479,
+      "player": "Muhammad Yuldashev",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 32,
+      "medianX": 52.0,
+      "medianY": 89.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 871965,
+      "player": "Azizbek Amanov",
+      "team": "FC Buxoro",
+      "broadPosition": "F",
+      "points": 99,
+      "medianX": 64.0,
+      "medianY": 33.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1130234,
+      "player": "Dominik Begić",
+      "team": "FC Buxoro",
+      "broadPosition": "F",
+      "points": 46,
+      "medianX": 74.0,
+      "medianY": 37.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1033941,
+      "player": "Shakhboz Jurabekov",
+      "team": "FC Buxoro",
+      "broadPosition": "F",
+      "points": 40,
+      "medianX": 64.0,
+      "medianY": 75.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 1000469,
+      "player": "Abrorbek Ismoilov",
+      "team": "Neftchi Fergana",
+      "broadPosition": "D",
+      "points": 69,
+      "medianX": 57.0,
+      "medianY": 17.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 155815,
+      "player": "Mukhsinjon Ubaydullaev",
+      "team": "Neftchi Fergana",
+      "broadPosition": "D",
+      "points": 69,
       "medianX": 31.0,
-      "medianY": 26.0
+      "medianY": 20.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 907325,
+      "player": "Anvar Gofurov",
+      "team": "Neftchi Fergana",
+      "broadPosition": "D",
+      "points": 56,
+      "medianX": 28.0,
+      "medianY": 58.0
     }
   ]
 }
