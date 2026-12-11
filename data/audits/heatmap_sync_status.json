@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-10T17:10:10.687932+00:00",
+  "generatedAt": "2026-12-11T18:35:27.582963+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 513,
+  "totalCachedHeatmaps": 525,
   "savedSamples": [
     {
       "eventId": 14606878,
-      "playerId": 291659,
-      "player": "Frane Ikić",
-      "team": "FC Buxoro",
+      "playerId": 934494,
+      "player": "Bojan Ciger",
+      "team": "Neftchi Fergana",
       "broadPosition": "D",
-      "points": 76,
+      "points": 55,
       "medianX": 33.0,
-      "medianY": 57.0
+      "medianY": 79.0
     },
     {
       "eventId": 14606878,
-      "playerId": 136708,
-      "player": "Josip Tomašević",
-      "team": "FC Buxoro",
+      "playerId": 792386,
+      "player": "Farrukh Sayfiev",
+      "team": "Neftchi Fergana",
       "broadPosition": "D",
-      "points": 95,
-      "medianX": 40.0,
-      "medianY": 81.0
-    },
-    {
-      "eventId": 14606878,
-      "playerId": 1403415,
-      "player": "Izzatillo Pulatov",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
       "points": 68,
-      "medianX": 54.0,
-      "medianY": 13.0
-    },
-    {
-      "eventId": 14606878,
-      "playerId": 1516006,
-      "player": "Ravshan Khayrullaev",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 66,
-      "medianX": 53.0,
-      "medianY": 41.0
-    },
-    {
-      "eventId": 14606878,
-      "playerId": 313076,
-      "player": "Frane Čirjak",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 62,
-      "medianX": 52.0,
-      "medianY": 60.0
-    },
-    {
-      "eventId": 14606878,
-      "playerId": 1107479,
-      "player": "Muhammad Yuldashev",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 32,
-      "medianX": 52.0,
+      "medianX": 61.0,
       "medianY": 89.0
     },
     {
       "eventId": 14606878,
-      "playerId": 871965,
-      "player": "Azizbek Amanov",
-      "team": "FC Buxoro",
-      "broadPosition": "F",
-      "points": 99,
-      "medianX": 64.0,
-      "medianY": 33.0
+      "playerId": 785512,
+      "player": "Jamshid Iskandarov",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 53,
+      "medianX": 60.0,
+      "medianY": 27.0
     },
     {
       "eventId": 14606878,
-      "playerId": 1130234,
-      "player": "Dominik Begić",
-      "team": "FC Buxoro",
+      "playerId": 793883,
+      "player": "Ikram Alibaev",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 56,
+      "medianX": 52.0,
+      "medianY": 54.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 799181,
+      "player": "Jovan Đokić",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 86,
+      "medianX": 40.0,
+      "medianY": 59.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 230166,
+      "player": "Vladimir Jovović",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 62,
+      "medianX": 67.0,
+      "medianY": 80.0
+    },
+    {
+      "eventId": 14606878,
+      "playerId": 878409,
+      "player": "Zoran Marušić",
+      "team": "Neftchi Fergana",
       "broadPosition": "F",
       "points": 46,
-      "medianX": 74.0,
-      "medianY": 37.0
-    },
-    {
-      "eventId": 14606878,
-      "playerId": 1033941,
-      "player": "Shakhboz Jurabekov",
-      "team": "FC Buxoro",
-      "broadPosition": "F",
-      "points": 40,
       "medianX": 64.0,
-      "medianY": 75.0
+      "medianY": 45.0
     },
     {
-      "eventId": 14606878,
-      "playerId": 1000469,
-      "player": "Abrorbek Ismoilov",
-      "team": "Neftchi Fergana",
+      "eventId": 14606883,
+      "playerId": 832298,
+      "player": "Dilshod Akhmadaliev",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 69,
-      "medianX": 57.0,
+      "points": 81,
+      "medianX": 37.0,
       "medianY": 17.0
     },
     {
-      "eventId": 14606878,
-      "playerId": 155815,
-      "player": "Mukhsinjon Ubaydullaev",
-      "team": "Neftchi Fergana",
+      "eventId": 14606883,
+      "playerId": 196608,
+      "player": "Giorgi Papava",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 69,
-      "medianX": 31.0,
-      "medianY": 20.0
+      "points": 68,
+      "medianX": 29.0,
+      "medianY": 35.0
     },
     {
-      "eventId": 14606878,
-      "playerId": 907325,
-      "player": "Anvar Gofurov",
-      "team": "Neftchi Fergana",
+      "eventId": 14606883,
+      "playerId": 195992,
+      "player": "Islom Tukhtakhuzhaev",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 56,
-      "medianX": 28.0,
-      "medianY": 58.0
+      "points": 85,
+      "medianX": 32.0,
+      "medianY": 67.0
+    },
+    {
+      "eventId": 14606883,
+      "playerId": 1403411,
+      "player": "Saidafzalkhon Akhrorov",
+      "team": "FC OKMK",
+      "broadPosition": "D",
+      "points": 60,
+      "medianX": 56.0,
+      "medianY": 84.0
+    },
+    {
+      "eventId": 14606883,
+      "playerId": 864192,
+      "player": "Rubén Sánchez",
+      "team": "FC OKMK",
+      "broadPosition": "M",
+      "points": 69,
+      "medianX": 47.0,
+      "medianY": 48.0
     }
   ]
 }
