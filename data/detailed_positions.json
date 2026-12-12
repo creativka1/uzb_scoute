@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "sourceFingerprint": "e7d6ddaf53edf5902eb127ead9d9091d3f73dc5e1bc3c5339cae8e039faea61b",
+  "sourceFingerprint": "54a5c1b3ded469b818c832a70781e37e7d239e0e5e239a634b8fdccc7feb2ecc",
   "method": {
     "source": "SofaScore player.positionsDetailed; only unambiguous compatible source positions",
     "heatmapRole": "supporting unverified candidate evidence only; pitch orientation is not verified",
@@ -13,9 +13,9 @@
     "usableTeamSides": 858,
     "playersWithAnyAppearance": 920,
     "playersWithDetailedPosition": 7,
-    "heatmapValidations": 184,
+    "heatmapValidations": 189,
     "heatmapConflicts": 0,
-    "heatmapReorderedFormationLines": 32,
+    "heatmapReorderedFormationLines": 33,
     "unsupportedFormations": {
       "3-4-1-2": 10,
       "4-3-1-2": 5,
@@ -7475,8 +7475,8 @@
         "RB": 1
       },
       "secondaryPositions": [],
-      "heatmapMatchesAvailable": 2,
-      "heatmapMatchesValidated": 0,
+      "heatmapMatchesAvailable": 3,
+      "heatmapMatchesValidated": 1,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
     },
@@ -7495,7 +7495,7 @@
         "DM": 1
       },
       "secondaryPositions": [],
-      "heatmapMatchesAvailable": 2,
+      "heatmapMatchesAvailable": 3,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
@@ -7540,8 +7540,8 @@
           "share": 0.333
         }
       ],
-      "heatmapMatchesAvailable": 2,
-      "heatmapMatchesValidated": 2,
+      "heatmapMatchesAvailable": 3,
+      "heatmapMatchesValidated": 3,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
     },
@@ -7596,8 +7596,8 @@
           "share": 0.238
         }
       ],
-      "heatmapMatchesAvailable": 2,
-      "heatmapMatchesValidated": 1,
+      "heatmapMatchesAvailable": 3,
+      "heatmapMatchesValidated": 2,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
     },
@@ -7622,7 +7622,7 @@
           "share": 0.5
         }
       ],
-      "heatmapMatchesAvailable": 1,
+      "heatmapMatchesAvailable": 2,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
@@ -9892,7 +9892,7 @@
           "share": 0.4
         }
       ],
-      "heatmapMatchesAvailable": 1,
+      "heatmapMatchesAvailable": 2,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
@@ -9912,7 +9912,7 @@
         "ST": 1
       },
       "secondaryPositions": [],
-      "heatmapMatchesAvailable": 1,
+      "heatmapMatchesAvailable": 2,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
@@ -10370,25 +10370,19 @@
       "status": "unverified_lineup_order",
       "sourcePositions": [],
       "startsUsed": 21,
-      "primaryStarts": 11,
-      "primaryShare": 0.524,
+      "primaryStarts": 12,
+      "primaryShare": 0.571,
       "positionDistribution": {
-        "LW": 11,
-        "RW": 5,
+        "LW": 12,
+        "RW": 4,
         "RM": 2,
         "CM": 1,
         "LM": 1,
         "AM": 1
       },
-      "secondaryPositions": [
-        {
-          "position": "RW",
-          "starts": 5,
-          "share": 0.238
-        }
-      ],
-      "heatmapMatchesAvailable": 2,
-      "heatmapMatchesValidated": 1,
+      "secondaryPositions": [],
+      "heatmapMatchesAvailable": 3,
+      "heatmapMatchesValidated": 2,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
     },
@@ -11747,13 +11741,12 @@
       "status": "unverified_lineup_order",
       "sourcePositions": [],
       "startsUsed": 29,
-      "primaryStarts": 19,
-      "primaryShare": 0.655,
+      "primaryStarts": 20,
+      "primaryShare": 0.69,
       "positionDistribution": {
-        "RW": 19,
+        "RW": 20,
         "RM": 6,
         "CM": 2,
-        "LW": 1,
         "RWB": 1
       },
       "secondaryPositions": [
@@ -11763,8 +11756,8 @@
           "share": 0.207
         }
       ],
-      "heatmapMatchesAvailable": 2,
-      "heatmapMatchesValidated": 2,
+      "heatmapMatchesAvailable": 3,
+      "heatmapMatchesValidated": 3,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
     },
@@ -12635,7 +12628,7 @@
         "AM": 1
       },
       "secondaryPositions": [],
-      "heatmapMatchesAvailable": 0,
+      "heatmapMatchesAvailable": 1,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
@@ -13696,7 +13689,7 @@
         "ST": 3
       },
       "secondaryPositions": [],
-      "heatmapMatchesAvailable": 1,
+      "heatmapMatchesAvailable": 2,
       "heatmapMatchesValidated": 0,
       "heatmapConflicts": 0,
       "method": "SofaScore confirmed lineup + formation; cached heatmap is used as a side consistency check when available"
