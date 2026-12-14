@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-13T16:31:01.553449+00:00",
+  "generatedAt": "2026-12-14T17:54:29.564070+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 548,
+  "totalCachedHeatmaps": 560,
   "savedSamples": [
     {
-      "eventId": 14606883,
-      "playerId": 920742,
-      "player": "Oybek Rustamov",
-      "team": "FC OKMK",
-      "broadPosition": "M",
+      "eventId": 14606876,
+      "playerId": 333625,
+      "player": "Igor Sergeev",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "F",
+      "points": 40,
+      "medianX": 60.0,
+      "medianY": 50.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 359446,
+      "player": "Bashar Resan",
+      "team": "Pakhtakor Tashkent",
+      "broadPosition": "F",
       "points": 74,
-      "medianX": 40.0,
-      "medianY": 53.0
-    },
-    {
-      "eventId": 14606883,
-      "playerId": 1165681,
-      "player": "Ruslanbek Jiyanov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "M",
-      "points": 83,
-      "medianX": 66.0,
-      "medianY": 79.0
-    },
-    {
-      "eventId": 14606883,
-      "playerId": 1165678,
-      "player": "Mukhammadali Giyosov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "F",
-      "points": 86,
-      "medianX": 64.0,
-      "medianY": 21.0
-    },
-    {
-      "eventId": 14606883,
-      "playerId": 977082,
-      "player": "Pedro",
-      "team": "Navbahor Namangan",
-      "broadPosition": "F",
-      "points": 41,
-      "medianX": 70.0,
-      "medianY": 53.0
+      "medianX": 65.0,
+      "medianY": 71.0
     },
     {
       "eventId": 14606876,
-      "playerId": 888187,
-      "player": "Khozhiakbar Alizhonov",
-      "team": "Pakhtakor Tashkent",
+      "playerId": 886397,
+      "player": "Nikoloz Mali",
+      "team": "FC Bunyodkor",
       "broadPosition": "D",
-      "points": 104,
-      "medianX": 53.0,
-      "medianY": 16.0
-    },
-    {
-      "eventId": 14606876,
-      "playerId": 1489504,
-      "player": "Muhammadrasul Abdumajidov",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 63,
-      "medianX": 28.0,
-      "medianY": 33.0
-    },
-    {
-      "eventId": 14606876,
-      "playerId": 1156415,
-      "player": "Mukhammadkodir Khamraliev",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 71,
-      "medianX": 26.0,
-      "medianY": 67.0
-    },
-    {
-      "eventId": 14606876,
-      "playerId": 1094496,
-      "player": "Umar Adhamzoda",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "D",
-      "points": 89,
+      "points": 87,
       "medianX": 41.0,
-      "medianY": 88.0
+      "medianY": 19.0
     },
     {
       "eventId": 14606876,
-      "playerId": 1006950,
-      "player": "Sardor Sobirkhuzhaev",
-      "team": "Pakhtakor Tashkent",
+      "playerId": 333605,
+      "player": "Boburbek Yuldashov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "D",
+      "points": 13,
+      "medianX": 30.0,
+      "medianY": 22.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 796350,
+      "player": "Najmiddin Normurodov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "D",
+      "points": 123,
+      "medianX": 32.0,
+      "medianY": 28.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 804461,
+      "player": "Itsuki Urata",
+      "team": "FC Bunyodkor",
+      "broadPosition": "D",
+      "points": 54,
+      "medianX": 49.0,
+      "medianY": 81.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 889274,
+      "player": "Imeda Ashortia",
+      "team": "FC Bunyodkor",
       "broadPosition": "M",
-      "points": 67,
-      "medianX": 57.0,
+      "points": 58,
+      "medianX": 72.0,
+      "medianY": 12.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 965802,
+      "player": "Rasul Yuldashev",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 32,
+      "medianX": 41.0,
+      "medianY": 53.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 1386418,
+      "player": "Nosirzhon Abdusalomov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 35,
+      "medianX": 65.0,
+      "medianY": 74.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 882588,
+      "player": "Martin Šroler",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 23,
+      "medianX": 58.0,
+      "medianY": 75.0
+    },
+    {
+      "eventId": 14606876,
+      "playerId": 1470234,
+      "player": "Azizbek Tulkunbekov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 72,
+      "medianX": 54.0,
       "medianY": 39.0
     },
     {
       "eventId": 14606876,
-      "playerId": 1156408,
-      "player": "Abdurauf Buriev",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "M",
-      "points": 72,
-      "medianX": 43.0,
-      "medianY": 56.0
-    },
-    {
-      "eventId": 14606876,
-      "playerId": 1219102,
-      "player": "Ibrokhim Ibrokhimov",
-      "team": "Pakhtakor Tashkent",
-      "broadPosition": "M",
-      "points": 49,
-      "medianX": 59.0,
-      "medianY": 60.0
-    },
-    {
-      "eventId": 14606876,
-      "playerId": 358880,
-      "player": "Dostonbek Khamdamov",
-      "team": "Pakhtakor Tashkent",
+      "playerId": 1105243,
+      "player": "Matija Krivokapić",
+      "team": "FC Bunyodkor",
       "broadPosition": "F",
-      "points": 41,
-      "medianX": 54.0,
-      "medianY": 20.0
+      "points": 45,
+      "medianX": 63.0,
+      "medianY": 57.0
     }
   ]
 }
