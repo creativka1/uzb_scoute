@@ -1,122 +1,132 @@
 {
-  "generatedAt": "2026-12-18T08:41:27.847937+00:00",
-  "status": "partial",
-  "failedResponsesThisRun": 1,
+  "generatedAt": "2026-12-19T08:23:37.707488+00:00",
+  "status": "success",
+  "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
-  "heatmapsSavedThisRun": 11,
+  "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 607,
+  "totalCachedHeatmaps": 619,
   "savedSamples": [
     {
-      "eventId": 14606874,
-      "playerId": 2066412,
-      "player": "Shahzod  Turopov",
-      "team": "PFK Qizilqum",
+      "eventId": 14606872,
+      "playerId": 934494,
+      "player": "Bojan Ciger",
+      "team": "Neftchi Fergana",
+      "broadPosition": "D",
+      "points": 67,
+      "medianX": 37.0,
+      "medianY": 77.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 230166,
+      "player": "Vladimir Jovović",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 48,
+      "medianX": 69.0,
+      "medianY": 75.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 878409,
+      "player": "Zoran Marušić",
+      "team": "Neftchi Fergana",
+      "broadPosition": "F",
+      "points": 53,
+      "medianX": 67.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1474945,
+      "player": "Javokhir Jorayev",
+      "team": "Surkhon Termez",
+      "broadPosition": "D",
+      "points": 60,
+      "medianX": 43.0,
+      "medianY": 11.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1113127,
+      "player": "Nodirkhon Nematkhonov",
+      "team": "Surkhon Termez",
+      "broadPosition": "D",
+      "points": 79,
+      "medianX": 32.0,
+      "medianY": 28.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 280647,
+      "player": "Dzhamaldin Khodzhaniyazov",
+      "team": "Surkhon Termez",
+      "broadPosition": "D",
+      "points": 80,
+      "medianX": 32.0,
+      "medianY": 72.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1201279,
+      "player": "Sunnatilla Poyonov",
+      "team": "Surkhon Termez",
+      "broadPosition": "D",
+      "points": 82,
+      "medianX": 45.0,
+      "medianY": 87.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1597255,
+      "player": "Bekhruz Karimov",
+      "team": "Surkhon Termez",
       "broadPosition": "M",
       "points": 50,
+      "medianX": 54.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1396630,
+      "player": "Nodirbek Abdikhalikov",
+      "team": "Surkhon Termez",
+      "broadPosition": "M",
+      "points": 45,
+      "medianX": 46.0,
+      "medianY": 37.0
+    },
+    {
+      "eventId": 14606872,
+      "playerId": 1090960,
+      "player": "Bekhzod Shamsiev",
+      "team": "Surkhon Termez",
+      "broadPosition": "M",
+      "points": 86,
       "medianX": 43.0,
-      "medianY": 55.0
+      "medianY": 66.0
     },
     {
-      "eventId": 14606874,
-      "playerId": 153854,
-      "player": "Jaba Jigauri",
-      "team": "PFK Qizilqum",
+      "eventId": 14606872,
+      "playerId": 1479303,
+      "player": "Asilbek Jumaev",
+      "team": "Surkhon Termez",
       "broadPosition": "M",
-      "points": 54,
-      "medianX": 60.0,
-      "medianY": 67.0
+      "points": 42,
+      "medianX": 64.0,
+      "medianY": 86.0
     },
     {
-      "eventId": 14606874,
-      "playerId": 907419,
-      "player": "Shohruz Norkhonov",
-      "team": "PFK Qizilqum",
+      "eventId": 14606872,
+      "playerId": 1033793,
+      "player": "Mukhammad-Ali Abdurakhmonov",
+      "team": "Surkhon Termez",
       "broadPosition": "F",
-      "points": 28,
-      "medianX": 69.0,
-      "medianY": 47.0
-    },
-    {
-      "eventId": 14606874,
-      "playerId": 924270,
-      "player": "Islom Kenzhaboev",
-      "team": "PFK Qizilqum",
-      "broadPosition": "F",
-      "points": 74,
-      "medianX": 70.0,
-      "medianY": 71.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 1000469,
-      "player": "Abrorbek Ismoilov",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 75,
-      "medianX": 58.0,
-      "medianY": 16.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 155815,
-      "player": "Mukhsinjon Ubaydullaev",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 110,
-      "medianX": 32.0,
-      "medianY": 14.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 907325,
-      "player": "Anvar Gofurov",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 65,
-      "medianX": 28.0,
-      "medianY": 42.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 792386,
-      "player": "Farrukh Sayfiev",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 66,
-      "medianX": 59.0,
-      "medianY": 89.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 785512,
-      "player": "Jamshid Iskandarov",
-      "team": "Neftchi Fergana",
-      "broadPosition": "M",
-      "points": 80,
-      "medianX": 59.0,
-      "medianY": 23.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 793883,
-      "player": "Ikram Alibaev",
-      "team": "Neftchi Fergana",
-      "broadPosition": "M",
-      "points": 83,
-      "medianX": 42.0,
-      "medianY": 46.0
-    },
-    {
-      "eventId": 14606872,
-      "playerId": 799181,
-      "player": "Jovan Đokić",
-      "team": "Neftchi Fergana",
-      "broadPosition": "M",
-      "points": 65,
-      "medianX": 43.0,
-      "medianY": 70.0
+      "points": 41,
+      "medianX": 67.0,
+      "medianY": 27.0
     }
   ]
 }
