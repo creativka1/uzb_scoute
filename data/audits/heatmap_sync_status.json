@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-20T08:39:36.773204+00:00",
+  "generatedAt": "2026-12-21T09:28:34.835390+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 631,
+  "totalCachedHeatmaps": 643,
   "savedSamples": [
     {
-      "eventId": 14606872,
-      "playerId": 1201277,
-      "player": "Rustam Turdimurodov",
-      "team": "Surkhon Termez",
-      "broadPosition": "F",
-      "points": 42,
-      "medianX": 65.0,
-      "medianY": 58.0
+      "eventId": 14606871,
+      "playerId": 1120045,
+      "player": "Sardor Kulmatov",
+      "team": "FC Buxoro",
+      "broadPosition": "D",
+      "points": 69,
+      "medianX": 33.0,
+      "medianY": 17.0
     },
     {
       "eventId": 14606871,
-      "playerId": 1112436,
-      "player": "Sunnatillokh Khamidzhonov",
-      "team": "FC Andijon",
+      "playerId": 291659,
+      "player": "Frane Ikić",
+      "team": "FC Buxoro",
       "broadPosition": "D",
-      "points": 81,
-      "medianX": 46.0,
-      "medianY": 12.0
+      "points": 60,
+      "medianX": 26.0,
+      "medianY": 34.0
     },
     {
       "eventId": 14606871,
-      "playerId": 138603,
-      "player": "Krystian Nowak",
-      "team": "FC Andijon",
+      "playerId": 799178,
+      "player": "Marko Kolaković",
+      "team": "FC Buxoro",
       "broadPosition": "D",
-      "points": 90,
-      "medianX": 32.0,
-      "medianY": 30.0
+      "points": 69,
+      "medianX": 33.0,
+      "medianY": 74.0
     },
     {
       "eventId": 14606871,
-      "playerId": 1092813,
-      "player": "Shakhzod Azmiddinov",
-      "team": "FC Andijon",
+      "playerId": 136708,
+      "player": "Josip Tomašević",
+      "team": "FC Buxoro",
       "broadPosition": "D",
-      "points": 108,
-      "medianX": 32.0,
-      "medianY": 70.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1112435,
-      "player": "Abduvokhid Gulomov",
-      "team": "FC Andijon",
-      "broadPosition": "D",
-      "points": 92,
-      "medianX": 42.0,
+      "points": 58,
+      "medianX": 54.0,
       "medianY": 89.0
     },
     {
       "eventId": 14606871,
-      "playerId": 1120872,
-      "player": "Mukhammadkarim Toirov",
-      "team": "FC Andijon",
+      "playerId": 871965,
+      "player": "Azizbek Amanov",
+      "team": "FC Buxoro",
       "broadPosition": "M",
-      "points": 76,
-      "medianX": 44.0,
-      "medianY": 51.0
+      "points": 72,
+      "medianX": 67.0,
+      "medianY": 27.0
     },
     {
       "eventId": 14606871,
-      "playerId": 796351,
-      "player": "Sardorbek Azimov",
-      "team": "FC Andijon",
+      "playerId": 1516006,
+      "player": "Ravshan Khayrullaev",
+      "team": "FC Buxoro",
       "broadPosition": "M",
-      "points": 60,
-      "medianX": 71.0,
-      "medianY": 18.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1156416,
-      "player": "Otabek Jurakuziev",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 55,
-      "medianX": 62.0,
-      "medianY": 25.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1107799,
-      "player": "Damir Temirov",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 65,
+      "points": 45,
       "medianX": 55.0,
+      "medianY": 57.0
+    },
+    {
+      "eventId": 14606871,
+      "playerId": 313076,
+      "player": "Frane Čirjak",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 46,
+      "medianX": 45.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606871,
+      "playerId": 1130234,
+      "player": "Dominik Begić",
+      "team": "FC Buxoro",
+      "broadPosition": "M",
+      "points": 58,
+      "medianX": 66.0,
       "medianY": 70.0
     },
     {
       "eventId": 14606871,
-      "playerId": 1156409,
-      "player": "Bektemir Abdumannonov",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 38,
-      "medianX": 64.0,
-      "medianY": 87.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1033942,
-      "player": "Usmonali Ismonaliev",
-      "team": "FC Andijon",
-      "broadPosition": "F",
-      "points": 46,
-      "medianX": 78.0,
-      "medianY": 64.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1033941,
-      "player": "Shakhboz Jurabekov",
+      "playerId": 1163817,
+      "player": "Toma Tabatadze",
       "team": "FC Buxoro",
+      "broadPosition": "F",
+      "points": 43,
+      "medianX": 69.0,
+      "medianY": 53.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1115843,
+      "player": "Sardor Sadulloev",
+      "team": "PFC Shurtan",
       "broadPosition": "D",
-      "points": 70,
-      "medianX": 59.0,
-      "medianY": 10.0
+      "points": 61,
+      "medianX": 24.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 2010024,
+      "player": "Ulugbek Khudoyberdiev",
+      "team": "PFC Shurtan",
+      "broadPosition": "D",
+      "points": 90,
+      "medianX": 21.0,
+      "medianY": 31.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1881777,
+      "player": "Azizbek  Pirmukhamedov",
+      "team": "PFC Shurtan",
+      "broadPosition": "D",
+      "points": 66,
+      "medianX": 20.0,
+      "medianY": 73.0
     }
   ]
 }
