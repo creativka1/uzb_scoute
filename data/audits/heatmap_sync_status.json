@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-21T09:28:34.835390+00:00",
+  "generatedAt": "2026-12-22T09:25:36.355389+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 643,
+  "totalCachedHeatmaps": 655,
   "savedSamples": [
     {
-      "eventId": 14606871,
-      "playerId": 1120045,
-      "player": "Sardor Kulmatov",
-      "team": "FC Buxoro",
+      "eventId": 14606870,
+      "playerId": 1034843,
+      "player": "Abror Toshkuziev",
+      "team": "PFC Shurtan",
       "broadPosition": "D",
-      "points": 69,
-      "medianX": 33.0,
-      "medianY": 17.0
+      "points": 66,
+      "medianX": 41.0,
+      "medianY": 90.0
     },
     {
-      "eventId": 14606871,
-      "playerId": 291659,
-      "player": "Frane Ikić",
-      "team": "FC Buxoro",
-      "broadPosition": "D",
-      "points": 60,
-      "medianX": 26.0,
-      "medianY": 34.0
+      "eventId": 14606870,
+      "playerId": 1121180,
+      "player": "Abubakr Rizo Turdialiev",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 63,
+      "medianX": 44.0,
+      "medianY": 37.0
     },
     {
-      "eventId": 14606871,
-      "playerId": 799178,
-      "player": "Marko Kolaković",
-      "team": "FC Buxoro",
-      "broadPosition": "D",
-      "points": 69,
-      "medianX": 33.0,
+      "eventId": 14606870,
+      "playerId": 794978,
+      "player": "Nuriddin Khasanov",
+      "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 31,
+      "medianX": 40.0,
       "medianY": 74.0
     },
     {
-      "eventId": 14606871,
-      "playerId": 136708,
-      "player": "Josip Tomašević",
-      "team": "FC Buxoro",
-      "broadPosition": "D",
-      "points": 58,
-      "medianX": 54.0,
-      "medianY": 89.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 871965,
-      "player": "Azizbek Amanov",
-      "team": "FC Buxoro",
+      "eventId": 14606870,
+      "playerId": 794334,
+      "player": "Doniyorjon Narzullaev",
+      "team": "PFC Shurtan",
       "broadPosition": "M",
-      "points": 72,
-      "medianX": 67.0,
-      "medianY": 27.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1516006,
-      "player": "Ravshan Khayrullaev",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 45,
-      "medianX": 55.0,
-      "medianY": 57.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 313076,
-      "player": "Frane Čirjak",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 46,
-      "medianX": 45.0,
-      "medianY": 48.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1130234,
-      "player": "Dominik Begić",
-      "team": "FC Buxoro",
-      "broadPosition": "M",
-      "points": 58,
-      "medianX": 66.0,
-      "medianY": 70.0
-    },
-    {
-      "eventId": 14606871,
-      "playerId": 1163817,
-      "player": "Toma Tabatadze",
-      "team": "FC Buxoro",
-      "broadPosition": "F",
-      "points": 43,
-      "medianX": 69.0,
-      "medianY": 53.0
+      "points": 35,
+      "medianX": 62.0,
+      "medianY": 17.0
     },
     {
       "eventId": 14606870,
-      "playerId": 1115843,
-      "player": "Sardor Sadulloev",
+      "playerId": 2209432,
+      "player": "Islomjon Kenjaboev",
       "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 61,
-      "medianX": 24.0,
-      "medianY": 13.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 2010024,
-      "player": "Ulugbek Khudoyberdiev",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 90,
-      "medianX": 21.0,
+      "broadPosition": "M",
+      "points": 63,
+      "medianX": 52.0,
       "medianY": 31.0
     },
     {
       "eventId": 14606870,
-      "playerId": 1881777,
-      "player": "Azizbek  Pirmukhamedov",
+      "playerId": 2048167,
+      "player": "Diyorbek Asomiddinov",
       "team": "PFC Shurtan",
+      "broadPosition": "M",
+      "points": 40,
+      "medianX": 59.0,
+      "medianY": 87.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1121901,
+      "player": "Pulatkhozha Kholdorkhonov",
+      "team": "PFC Shurtan",
+      "broadPosition": "F",
+      "points": 56,
+      "medianX": 54.0,
+      "medianY": 59.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 832298,
+      "player": "Dilshod Akhmadaliev",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 66,
-      "medianX": 20.0,
-      "medianY": 73.0
+      "points": 97,
+      "medianX": 53.0,
+      "medianY": 8.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 978392,
+      "player": "Avazbek Ulmasaliyev",
+      "team": "FC OKMK",
+      "broadPosition": "D",
+      "points": 120,
+      "medianX": 39.0,
+      "medianY": 24.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1019292,
+      "player": "Ibrokhim Yuldoshev",
+      "team": "FC OKMK",
+      "broadPosition": "D",
+      "points": 94,
+      "medianX": 34.0,
+      "medianY": 68.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1403411,
+      "player": "Saidafzalkhon Akhrorov",
+      "team": "FC OKMK",
+      "broadPosition": "D",
+      "points": 82,
+      "medianX": 59.0,
+      "medianY": 89.0
+    },
+    {
+      "eventId": 14606870,
+      "playerId": 1030478,
+      "player": "Arihiro Sentoku",
+      "team": "FC OKMK",
+      "broadPosition": "M",
+      "points": 35,
+      "medianX": 63.0,
+      "medianY": 71.0
     }
   ]
 }
