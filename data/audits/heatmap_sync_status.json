@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-22T09:25:36.355389+00:00",
+  "generatedAt": "2026-12-23T09:01:26.328712+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 655,
+  "totalCachedHeatmaps": 667,
   "savedSamples": [
     {
       "eventId": 14606870,
-      "playerId": 1034843,
-      "player": "Abror Toshkuziev",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 66,
-      "medianX": 41.0,
-      "medianY": 90.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 1121180,
-      "player": "Abubakr Rizo Turdialiev",
-      "team": "PFC Shurtan",
+      "playerId": 920742,
+      "player": "Oybek Rustamov",
+      "team": "FC OKMK",
       "broadPosition": "M",
-      "points": 63,
-      "medianX": 44.0,
-      "medianY": 37.0
+      "points": 113,
+      "medianX": 45.0,
+      "medianY": 45.0
     },
     {
       "eventId": 14606870,
-      "playerId": 794978,
-      "player": "Nuriddin Khasanov",
-      "team": "PFC Shurtan",
+      "playerId": 196608,
+      "player": "Giorgi Papava",
+      "team": "FC OKMK",
       "broadPosition": "M",
-      "points": 31,
-      "medianX": 40.0,
-      "medianY": 74.0
+      "points": 46,
+      "medianX": 61.0,
+      "medianY": 67.0
     },
     {
       "eventId": 14606870,
-      "playerId": 794334,
-      "player": "Doniyorjon Narzullaev",
-      "team": "PFC Shurtan",
-      "broadPosition": "M",
-      "points": 35,
-      "medianX": 62.0,
-      "medianY": 17.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 2209432,
-      "player": "Islomjon Kenjaboev",
-      "team": "PFC Shurtan",
-      "broadPosition": "M",
-      "points": 63,
-      "medianX": 52.0,
-      "medianY": 31.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 2048167,
-      "player": "Diyorbek Asomiddinov",
-      "team": "PFC Shurtan",
-      "broadPosition": "M",
-      "points": 40,
-      "medianX": 59.0,
-      "medianY": 87.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 1121901,
-      "player": "Pulatkhozha Kholdorkhonov",
-      "team": "PFC Shurtan",
+      "playerId": 1113128,
+      "player": "Nodirbek Abdurazzokov",
+      "team": "FC OKMK",
       "broadPosition": "F",
-      "points": 56,
-      "medianX": 54.0,
-      "medianY": 59.0
+      "points": 104,
+      "medianX": 67.0,
+      "medianY": 21.0
     },
     {
       "eventId": 14606870,
-      "playerId": 832298,
-      "player": "Dilshod Akhmadaliev",
+      "playerId": 1210114,
+      "player": "Aziz Kholmurodov",
       "team": "FC OKMK",
-      "broadPosition": "D",
-      "points": 97,
-      "medianX": 53.0,
-      "medianY": 8.0
+      "broadPosition": "F",
+      "points": 42,
+      "medianX": 72.0,
+      "medianY": 34.0
     },
     {
       "eventId": 14606870,
-      "playerId": 978392,
-      "player": "Avazbek Ulmasaliyev",
+      "playerId": 796349,
+      "player": "Khurshid Giyosov",
       "team": "FC OKMK",
+      "broadPosition": "F",
+      "points": 55,
+      "medianX": 76.0,
+      "medianY": 76.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 1381733,
+      "player": "Saidazamat Mirsaidov",
+      "team": "Navbahor Namangan",
       "broadPosition": "D",
-      "points": 120,
+      "points": 31,
       "medianX": 39.0,
+      "medianY": 14.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 1805020,
+      "player": "Doston Abdulkhaev",
+      "team": "Navbahor Namangan",
+      "broadPosition": "D",
+      "points": 38,
+      "medianX": 33.0,
       "medianY": 24.0
     },
     {
-      "eventId": 14606870,
-      "playerId": 1019292,
-      "player": "Ibrokhim Yuldoshev",
-      "team": "FC OKMK",
+      "eventId": 14606869,
+      "playerId": 1016139,
+      "player": "Higor Gabriel",
+      "team": "Navbahor Namangan",
       "broadPosition": "D",
-      "points": 94,
-      "medianX": 34.0,
-      "medianY": 68.0
+      "points": 41,
+      "medianX": 29.0,
+      "medianY": 48.0
     },
     {
-      "eventId": 14606870,
-      "playerId": 1403411,
-      "player": "Saidafzalkhon Akhrorov",
-      "team": "FC OKMK",
+      "eventId": 14606869,
+      "playerId": 912782,
+      "player": "Guilherme Guedes",
+      "team": "Navbahor Namangan",
       "broadPosition": "D",
-      "points": 82,
-      "medianX": 59.0,
-      "medianY": 89.0
+      "points": 56,
+      "medianX": 31.0,
+      "medianY": 69.0
     },
     {
-      "eventId": 14606870,
-      "playerId": 1030478,
-      "player": "Arihiro Sentoku",
-      "team": "FC OKMK",
+      "eventId": 14606869,
+      "playerId": 1165678,
+      "player": "Mukhammadali Giyosov",
+      "team": "Navbahor Namangan",
       "broadPosition": "M",
-      "points": 35,
-      "medianX": 63.0,
-      "medianY": 71.0
+      "points": 61,
+      "medianX": 67.0,
+      "medianY": 26.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 302998,
+      "player": "Benjamin Opeyemi Teidi",
+      "team": "Navbahor Namangan",
+      "broadPosition": "M",
+      "points": 54,
+      "medianX": 50.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 1146681,
+      "player": "Shokhmalik Komilov",
+      "team": "Navbahor Namangan",
+      "broadPosition": "M",
+      "points": 61,
+      "medianX": 53.0,
+      "medianY": 51.0
     }
   ]
 }
