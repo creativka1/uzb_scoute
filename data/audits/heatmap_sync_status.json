@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-23T09:01:26.328712+00:00",
+  "generatedAt": "2026-12-24T09:12:20.323050+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 667,
+  "totalCachedHeatmaps": 679,
   "savedSamples": [
     {
-      "eventId": 14606870,
-      "playerId": 920742,
-      "player": "Oybek Rustamov",
-      "team": "FC OKMK",
+      "eventId": 14606869,
+      "playerId": 959094,
+      "player": "Abbos Gulomov",
+      "team": "Navbahor Namangan",
       "broadPosition": "M",
-      "points": 113,
-      "medianX": 45.0,
-      "medianY": 45.0
+      "points": 62,
+      "medianX": 55.0,
+      "medianY": 84.0
     },
     {
-      "eventId": 14606870,
-      "playerId": 196608,
-      "player": "Giorgi Papava",
-      "team": "FC OKMK",
+      "eventId": 14606869,
+      "playerId": 1165681,
+      "player": "Ruslanbek Jiyanov",
+      "team": "Navbahor Namangan",
+      "broadPosition": "F",
+      "points": 76,
+      "medianX": 64.0,
+      "medianY": 80.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 888194,
+      "player": "Zabikhillo Urinboev",
+      "team": "Navbahor Namangan",
+      "broadPosition": "F",
+      "points": 60,
+      "medianX": 65.0,
+      "medianY": 39.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 786056,
+      "player": "Shukhrat Mukhammadiev",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 50,
+      "medianX": 35.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 924271,
+      "player": "Igor Golban",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 67,
+      "medianX": 35.0,
+      "medianY": 33.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 893000,
+      "player": "Umarbek Eshmuradov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 127,
+      "medianX": 39.0,
+      "medianY": 64.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 1014276,
+      "player": "Sherzod Nasrullaev",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "D",
+      "points": 113,
+      "medianX": 57.0,
+      "medianY": 88.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 1651894,
+      "player": "Sardorbek Bakhromov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 105,
+      "medianX": 49.0,
+      "medianY": 42.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 794333,
+      "player": "Sharof Mukhiddinov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 97,
+      "medianX": 59.0,
+      "medianY": 74.0
+    },
+    {
+      "eventId": 14606869,
+      "playerId": 900034,
+      "player": "Stefan Čolović",
+      "team": "Nasaf Qarshi",
       "broadPosition": "M",
       "points": 46,
-      "medianX": 61.0,
-      "medianY": 67.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 1113128,
-      "player": "Nodirbek Abdurazzokov",
-      "team": "FC OKMK",
-      "broadPosition": "F",
-      "points": 104,
-      "medianX": 67.0,
-      "medianY": 21.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 1210114,
-      "player": "Aziz Kholmurodov",
-      "team": "FC OKMK",
-      "broadPosition": "F",
-      "points": 42,
-      "medianX": 72.0,
-      "medianY": 34.0
-    },
-    {
-      "eventId": 14606870,
-      "playerId": 796349,
-      "player": "Khurshid Giyosov",
-      "team": "FC OKMK",
-      "broadPosition": "F",
-      "points": 55,
-      "medianX": 76.0,
-      "medianY": 76.0
+      "medianX": 66.0,
+      "medianY": 17.0
     },
     {
       "eventId": 14606869,
-      "playerId": 1381733,
-      "player": "Saidazamat Mirsaidov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "D",
-      "points": 31,
-      "medianX": 39.0,
-      "medianY": 14.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1805020,
-      "player": "Doston Abdulkhaev",
-      "team": "Navbahor Namangan",
-      "broadPosition": "D",
-      "points": 38,
-      "medianX": 33.0,
-      "medianY": 24.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1016139,
-      "player": "Higor Gabriel",
-      "team": "Navbahor Namangan",
-      "broadPosition": "D",
-      "points": 41,
-      "medianX": 29.0,
-      "medianY": 48.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 912782,
-      "player": "Guilherme Guedes",
-      "team": "Navbahor Namangan",
-      "broadPosition": "D",
-      "points": 56,
-      "medianX": 31.0,
-      "medianY": 69.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1165678,
-      "player": "Mukhammadali Giyosov",
-      "team": "Navbahor Namangan",
+      "playerId": 76429,
+      "player": "Dragan Ceran",
+      "team": "Nasaf Qarshi",
       "broadPosition": "M",
-      "points": 61,
-      "medianX": 67.0,
-      "medianY": 26.0
+      "points": 76,
+      "medianX": 60.0,
+      "medianY": 44.0
     },
     {
       "eventId": 14606869,
-      "playerId": 302998,
-      "player": "Benjamin Opeyemi Teidi",
-      "team": "Navbahor Namangan",
+      "playerId": 987106,
+      "player": "Adenis Shala",
+      "team": "Nasaf Qarshi",
       "broadPosition": "M",
-      "points": 54,
-      "medianX": 50.0,
-      "medianY": 48.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1146681,
-      "player": "Shokhmalik Komilov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "M",
-      "points": 61,
-      "medianX": 53.0,
-      "medianY": 51.0
+      "points": 66,
+      "medianX": 69.0,
+      "medianY": 83.0
     }
   ]
 }
