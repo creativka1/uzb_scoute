@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-24T09:12:20.323050+00:00",
+  "generatedAt": "2026-12-25T09:23:08.437790+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 679,
+  "totalCachedHeatmaps": 691,
   "savedSamples": [
     {
       "eventId": 14606869,
-      "playerId": 959094,
-      "player": "Abbos Gulomov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "M",
-      "points": 62,
-      "medianX": 55.0,
-      "medianY": 84.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1165681,
-      "player": "Ruslanbek Jiyanov",
-      "team": "Navbahor Namangan",
-      "broadPosition": "F",
-      "points": 76,
-      "medianX": 64.0,
-      "medianY": 80.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 888194,
-      "player": "Zabikhillo Urinboev",
-      "team": "Navbahor Namangan",
-      "broadPosition": "F",
-      "points": 60,
-      "medianX": 65.0,
-      "medianY": 39.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 786056,
-      "player": "Shukhrat Mukhammadiev",
+      "playerId": 1121169,
+      "player": "Khuisain Norchaev",
       "team": "Nasaf Qarshi",
+      "broadPosition": "F",
+      "points": 36,
+      "medianX": 73.0,
+      "medianY": 50.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1474945,
+      "player": "Javokhir Jorayev",
+      "team": "Surkhon Termez",
       "broadPosition": "D",
-      "points": 50,
-      "medianX": 35.0,
+      "points": 40,
+      "medianX": 53.0,
       "medianY": 13.0
     },
     {
-      "eventId": 14606869,
-      "playerId": 924271,
-      "player": "Igor Golban",
-      "team": "Nasaf Qarshi",
+      "eventId": 14606868,
+      "playerId": 1113127,
+      "player": "Nodirkhon Nematkhonov",
+      "team": "Surkhon Termez",
       "broadPosition": "D",
-      "points": 67,
-      "medianX": 35.0,
-      "medianY": 33.0
+      "points": 65,
+      "medianX": 32.0,
+      "medianY": 35.0
     },
     {
-      "eventId": 14606869,
-      "playerId": 893000,
-      "player": "Umarbek Eshmuradov",
-      "team": "Nasaf Qarshi",
+      "eventId": 14606868,
+      "playerId": 280647,
+      "player": "Dzhamaldin Khodzhaniyazov",
+      "team": "Surkhon Termez",
       "broadPosition": "D",
-      "points": 127,
-      "medianX": 39.0,
-      "medianY": 64.0
+      "points": 65,
+      "medianX": 33.0,
+      "medianY": 77.0
     },
     {
-      "eventId": 14606869,
-      "playerId": 1014276,
-      "player": "Sherzod Nasrullaev",
-      "team": "Nasaf Qarshi",
+      "eventId": 14606868,
+      "playerId": 1201279,
+      "player": "Sunnatilla Poyonov",
+      "team": "Surkhon Termez",
       "broadPosition": "D",
-      "points": 113,
-      "medianX": 57.0,
-      "medianY": 88.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 1651894,
-      "player": "Sardorbek Bakhromov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 105,
-      "medianX": 49.0,
-      "medianY": 42.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 794333,
-      "player": "Sharof Mukhiddinov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 97,
-      "medianX": 59.0,
-      "medianY": 74.0
-    },
-    {
-      "eventId": 14606869,
-      "playerId": 900034,
-      "player": "Stefan Čolović",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
       "points": 46,
-      "medianX": 66.0,
-      "medianY": 17.0
+      "medianX": 50.0,
+      "medianY": 90.0
     },
     {
-      "eventId": 14606869,
-      "playerId": 76429,
-      "player": "Dragan Ceran",
-      "team": "Nasaf Qarshi",
+      "eventId": 14606868,
+      "playerId": 1597255,
+      "player": "Bekhruz Karimov",
+      "team": "Surkhon Termez",
       "broadPosition": "M",
-      "points": 76,
-      "medianX": 60.0,
-      "medianY": 44.0
+      "points": 56,
+      "medianX": 55.0,
+      "medianY": 19.0
     },
     {
-      "eventId": 14606869,
-      "playerId": 987106,
-      "player": "Adenis Shala",
-      "team": "Nasaf Qarshi",
+      "eventId": 14606868,
+      "playerId": 1396630,
+      "player": "Nodirbek Abdikhalikov",
+      "team": "Surkhon Termez",
       "broadPosition": "M",
-      "points": 66,
-      "medianX": 69.0,
-      "medianY": 83.0
+      "points": 41,
+      "medianX": 43.0,
+      "medianY": 47.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1090960,
+      "player": "Bekhzod Shamsiev",
+      "team": "Surkhon Termez",
+      "broadPosition": "M",
+      "points": 73,
+      "medianX": 45.0,
+      "medianY": 72.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1479303,
+      "player": "Asilbek Jumaev",
+      "team": "Surkhon Termez",
+      "broadPosition": "M",
+      "points": 62,
+      "medianX": 57.0,
+      "medianY": 82.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1033793,
+      "player": "Mukhammad-Ali Abdurakhmonov",
+      "team": "Surkhon Termez",
+      "broadPosition": "F",
+      "points": 24,
+      "medianX": 68.0,
+      "medianY": 37.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1201277,
+      "player": "Rustam Turdimurodov",
+      "team": "Surkhon Termez",
+      "broadPosition": "F",
+      "points": 46,
+      "medianX": 64.0,
+      "medianY": 61.0
+    },
+    {
+      "eventId": 14606868,
+      "playerId": 1112436,
+      "player": "Sunnatillokh Khamidzhonov",
+      "team": "FC Andijon",
+      "broadPosition": "D",
+      "points": 73,
+      "medianX": 42.0,
+      "medianY": 7.0
     }
   ]
 }
