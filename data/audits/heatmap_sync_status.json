@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-26T08:57:14.956215+00:00",
+  "generatedAt": "2026-12-27T09:17:33.466519+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 703,
+  "totalCachedHeatmaps": 715,
   "savedSamples": [
     {
-      "eventId": 14606868,
-      "playerId": 138603,
-      "player": "Krystian Nowak",
-      "team": "FC Andijon",
+      "eventId": 14606866,
+      "playerId": 804461,
+      "player": "Itsuki Urata",
+      "team": "FC Bunyodkor",
       "broadPosition": "D",
-      "points": 82,
-      "medianX": 25.0,
-      "medianY": 29.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1092813,
-      "player": "Shakhzod Azmiddinov",
-      "team": "FC Andijon",
-      "broadPosition": "D",
-      "points": 35,
-      "medianX": 35.0,
-      "medianY": 65.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 796351,
-      "player": "Sardorbek Azimov",
-      "team": "FC Andijon",
-      "broadPosition": "D",
-      "points": 41,
-      "medianX": 44.0,
-      "medianY": 87.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1544947,
-      "player": "Saidumarkhon Saidnurullaev",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 22,
-      "medianX": 59.0,
-      "medianY": 22.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1120872,
-      "player": "Mukhammadkarim Toirov",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 81,
-      "medianX": 44.0,
-      "medianY": 47.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1107799,
-      "player": "Damir Temirov",
-      "team": "FC Andijon",
-      "broadPosition": "M",
-      "points": 36,
-      "medianX": 59.0,
-      "medianY": 55.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1033942,
-      "player": "Usmonali Ismonaliev",
-      "team": "FC Andijon",
-      "broadPosition": "F",
-      "points": 42,
-      "medianX": 58.0,
-      "medianY": 49.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 988633,
-      "player": "Ismaheel Akinade",
-      "team": "FC Andijon",
-      "broadPosition": "F",
-      "points": 26,
-      "medianX": 71.0,
-      "medianY": 30.0
-    },
-    {
-      "eventId": 14606868,
-      "playerId": 1156409,
-      "player": "Bektemir Abdumannonov",
-      "team": "FC Andijon",
-      "broadPosition": "F",
-      "points": 18,
-      "medianX": 66.0,
-      "medianY": 90.0
+      "points": 92,
+      "medianX": 42.0,
+      "medianY": 83.0
     },
     {
       "eventId": 14606866,
-      "playerId": 886397,
-      "player": "Nikoloz Mali",
+      "playerId": 965802,
+      "player": "Rasul Yuldashev",
       "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 97,
-      "medianX": 47.0,
-      "medianY": 12.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 796350,
-      "player": "Najmiddin Normurodov",
-      "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 132,
-      "medianX": 29.0,
+      "broadPosition": "M",
+      "points": 63,
+      "medianX": 42.0,
       "medianY": 45.0
     },
     {
       "eventId": 14606866,
-      "playerId": 878114,
-      "player": "Marko Bugarin",
+      "playerId": 889274,
+      "player": "Imeda Ashortia",
       "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 64,
+      "medianX": 68.0,
+      "medianY": 10.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1470234,
+      "player": "Azizbek Tulkunbekov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 79,
+      "medianX": 56.0,
+      "medianY": 35.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1474712,
+      "player": "Asadbek Rakhimjonov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 24,
+      "medianX": 48.0,
+      "medianY": 68.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1386418,
+      "player": "Nosirzhon Abdusalomov",
+      "team": "FC Bunyodkor",
+      "broadPosition": "M",
+      "points": 45,
+      "medianX": 63.0,
+      "medianY": 89.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1105243,
+      "player": "Matija Krivokapić",
+      "team": "FC Bunyodkor",
+      "broadPosition": "F",
+      "points": 60,
+      "medianX": 60.0,
+      "medianY": 66.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1034627,
+      "player": "Zafar Akromov",
+      "team": "Mash Al Mubarek",
       "broadPosition": "D",
-      "points": 70,
-      "medianX": 33.0,
-      "medianY": 67.0
+      "points": 49,
+      "medianX": 38.0,
+      "medianY": 12.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1064332,
+      "player": "Dmitriy Yashin",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "D",
+      "points": 66,
+      "medianX": 35.0,
+      "medianY": 37.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 832291,
+      "player": "Sherzod Fayziev",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "D",
+      "points": 57,
+      "medianX": 36.0,
+      "medianY": 66.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1033929,
+      "player": "Ergash Ismoilov",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "D",
+      "points": 77,
+      "medianX": 43.0,
+      "medianY": 88.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 937271,
+      "player": "Mukhammadali Alikulov",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "M",
+      "points": 57,
+      "medianX": 58.0,
+      "medianY": 58.0
     }
   ]
 }
