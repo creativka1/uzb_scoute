@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-27T09:17:33.466519+00:00",
+  "generatedAt": "2026-12-28T10:12:11.444868+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 715,
+  "totalCachedHeatmaps": 727,
   "savedSamples": [
     {
       "eventId": 14606866,
-      "playerId": 804461,
-      "player": "Itsuki Urata",
-      "team": "FC Bunyodkor",
-      "broadPosition": "D",
-      "points": 92,
-      "medianX": 42.0,
-      "medianY": 83.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 965802,
-      "player": "Rasul Yuldashev",
-      "team": "FC Bunyodkor",
-      "broadPosition": "M",
-      "points": 63,
-      "medianX": 42.0,
-      "medianY": 45.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 889274,
-      "player": "Imeda Ashortia",
-      "team": "FC Bunyodkor",
-      "broadPosition": "M",
-      "points": 64,
-      "medianX": 68.0,
-      "medianY": 10.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1470234,
-      "player": "Azizbek Tulkunbekov",
-      "team": "FC Bunyodkor",
-      "broadPosition": "M",
-      "points": 79,
-      "medianX": 56.0,
-      "medianY": 35.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1474712,
-      "player": "Asadbek Rakhimjonov",
-      "team": "FC Bunyodkor",
-      "broadPosition": "M",
-      "points": 24,
-      "medianX": 48.0,
-      "medianY": 68.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1386418,
-      "player": "Nosirzhon Abdusalomov",
-      "team": "FC Bunyodkor",
-      "broadPosition": "M",
-      "points": 45,
-      "medianX": 63.0,
-      "medianY": 89.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1105243,
-      "player": "Matija Krivokapić",
-      "team": "FC Bunyodkor",
-      "broadPosition": "F",
-      "points": 60,
-      "medianX": 60.0,
-      "medianY": 66.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1034627,
-      "player": "Zafar Akromov",
+      "playerId": 1016149,
+      "player": "Javohir Abdualimov",
       "team": "Mash Al Mubarek",
+      "broadPosition": "M",
+      "points": 37,
+      "medianX": 53.0,
+      "medianY": 58.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 2070683,
+      "player": "Islombek Baratov",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "M",
+      "points": 51,
+      "medianX": 58.0,
+      "medianY": 13.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1016186,
+      "player": "Sardor Abduraimov",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "M",
+      "points": 51,
+      "medianX": 57.0,
+      "medianY": 49.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 2115532,
+      "player": "Nuriddin  Nuriddinov",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "M",
+      "points": 66,
+      "medianX": 66.0,
+      "medianY": 84.0
+    },
+    {
+      "eventId": 14606866,
+      "playerId": 1016155,
+      "player": "Khumoyun Murtazoev",
+      "team": "Mash Al Mubarek",
+      "broadPosition": "F",
+      "points": 39,
+      "medianX": 77.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 832298,
+      "player": "Dilshod Akhmadaliev",
+      "team": "FC OKMK",
       "broadPosition": "D",
       "points": 49,
-      "medianX": 38.0,
-      "medianY": 12.0
+      "medianX": 29.0,
+      "medianY": 14.0
     },
     {
-      "eventId": 14606866,
-      "playerId": 1064332,
-      "player": "Dmitriy Yashin",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 195992,
+      "player": "Islom Tukhtakhuzhaev",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 66,
-      "medianX": 35.0,
-      "medianY": 37.0
+      "points": 53,
+      "medianX": 29.0,
+      "medianY": 39.0
     },
     {
-      "eventId": 14606866,
-      "playerId": 832291,
-      "player": "Sherzod Fayziev",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 978392,
+      "player": "Avazbek Ulmasaliyev",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 57,
-      "medianX": 36.0,
-      "medianY": 66.0
+      "points": 58,
+      "medianX": 27.0,
+      "medianY": 62.0
     },
     {
-      "eventId": 14606866,
-      "playerId": 1033929,
-      "player": "Ergash Ismoilov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 1403411,
+      "player": "Saidafzalkhon Akhrorov",
+      "team": "FC OKMK",
       "broadPosition": "D",
-      "points": 77,
-      "medianX": 43.0,
-      "medianY": 88.0
+      "points": 56,
+      "medianX": 29.0,
+      "medianY": 84.0
     },
     {
-      "eventId": 14606866,
-      "playerId": 937271,
-      "player": "Mukhammadali Alikulov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 196608,
+      "player": "Giorgi Papava",
+      "team": "FC OKMK",
       "broadPosition": "M",
-      "points": 57,
+      "points": 55,
       "medianX": 58.0,
-      "medianY": 58.0
+      "medianY": 52.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 920742,
+      "player": "Oybek Rustamov",
+      "team": "FC OKMK",
+      "broadPosition": "M",
+      "points": 75,
+      "medianX": 43.0,
+      "medianY": 52.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 1113128,
+      "player": "Nodirbek Abdurazzokov",
+      "team": "FC OKMK",
+      "broadPosition": "M",
+      "points": 61,
+      "medianX": 55.0,
+      "medianY": 28.0
     }
   ]
 }
