@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-28T10:12:11.444868+00:00",
+  "generatedAt": "2026-12-29T09:55:26.848108+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 727,
+  "totalCachedHeatmaps": 739,
   "savedSamples": [
     {
-      "eventId": 14606866,
-      "playerId": 1016149,
-      "player": "Javohir Abdualimov",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 864192,
+      "player": "Rubén Sánchez",
+      "team": "FC OKMK",
       "broadPosition": "M",
-      "points": 37,
-      "medianX": 53.0,
-      "medianY": 58.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 2070683,
-      "player": "Islombek Baratov",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "M",
-      "points": 51,
-      "medianX": 58.0,
-      "medianY": 13.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 1016186,
-      "player": "Sardor Abduraimov",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "M",
-      "points": 51,
-      "medianX": 57.0,
-      "medianY": 49.0
-    },
-    {
-      "eventId": 14606866,
-      "playerId": 2115532,
-      "player": "Nuriddin  Nuriddinov",
-      "team": "Mash Al Mubarek",
-      "broadPosition": "M",
-      "points": 66,
+      "points": 59,
       "medianX": 66.0,
-      "medianY": 84.0
+      "medianY": 52.0
     },
     {
-      "eventId": 14606866,
-      "playerId": 1016155,
-      "player": "Khumoyun Murtazoev",
-      "team": "Mash Al Mubarek",
+      "eventId": 14606867,
+      "playerId": 796349,
+      "player": "Khurshid Giyosov",
+      "team": "FC OKMK",
+      "broadPosition": "M",
+      "points": 55,
+      "medianX": 69.0,
+      "medianY": 81.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 1210114,
+      "player": "Aziz Kholmurodov",
+      "team": "FC OKMK",
       "broadPosition": "F",
-      "points": 39,
-      "medianX": 77.0,
+      "points": 55,
+      "medianX": 67.0,
       "medianY": 48.0
     },
     {
       "eventId": 14606867,
-      "playerId": 832298,
-      "player": "Dilshod Akhmadaliev",
-      "team": "FC OKMK",
+      "playerId": 1191887,
+      "player": "Zafarmurod Abdurakhmatov",
+      "team": "Nasaf Qarshi",
       "broadPosition": "D",
-      "points": 49,
-      "medianX": 29.0,
-      "medianY": 14.0
+      "points": 63,
+      "medianX": 36.0,
+      "medianY": 19.0
     },
     {
       "eventId": 14606867,
-      "playerId": 195992,
-      "player": "Islom Tukhtakhuzhaev",
-      "team": "FC OKMK",
+      "playerId": 893000,
+      "player": "Umarbek Eshmuradov",
+      "team": "Nasaf Qarshi",
       "broadPosition": "D",
-      "points": 53,
-      "medianX": 29.0,
-      "medianY": 39.0
+      "points": 72,
+      "medianX": 34.0,
+      "medianY": 33.0
     },
     {
       "eventId": 14606867,
-      "playerId": 978392,
-      "player": "Avazbek Ulmasaliyev",
-      "team": "FC OKMK",
+      "playerId": 1000388,
+      "player": "Alibek Davronov",
+      "team": "Nasaf Qarshi",
       "broadPosition": "D",
-      "points": 58,
-      "medianX": 27.0,
-      "medianY": 62.0
+      "points": 70,
+      "medianX": 36.0,
+      "medianY": 64.0
     },
     {
       "eventId": 14606867,
-      "playerId": 1403411,
-      "player": "Saidafzalkhon Akhrorov",
-      "team": "FC OKMK",
+      "playerId": 1014276,
+      "player": "Sherzod Nasrullaev",
+      "team": "Nasaf Qarshi",
       "broadPosition": "D",
-      "points": 56,
-      "medianX": 29.0,
-      "medianY": 84.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 196608,
-      "player": "Giorgi Papava",
-      "team": "FC OKMK",
-      "broadPosition": "M",
-      "points": 55,
-      "medianX": 58.0,
-      "medianY": 52.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 920742,
-      "player": "Oybek Rustamov",
-      "team": "FC OKMK",
-      "broadPosition": "M",
       "points": 75,
-      "medianX": 43.0,
-      "medianY": 52.0
+      "medianX": 62.0,
+      "medianY": 86.0
     },
     {
       "eventId": 14606867,
-      "playerId": 1113128,
-      "player": "Nodirbek Abdurazzokov",
-      "team": "FC OKMK",
+      "playerId": 1651894,
+      "player": "Sardorbek Bakhromov",
+      "team": "Nasaf Qarshi",
       "broadPosition": "M",
-      "points": 61,
-      "medianX": 55.0,
-      "medianY": 28.0
+      "points": 91,
+      "medianX": 45.0,
+      "medianY": 42.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 794333,
+      "player": "Sharof Mukhiddinov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 60,
+      "medianX": 62.0,
+      "medianY": 66.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 987106,
+      "player": "Adenis Shala",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 58,
+      "medianX": 75.0,
+      "medianY": 32.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 76429,
+      "player": "Dragan Ceran",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 77,
+      "medianX": 69.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606867,
+      "playerId": 963837,
+      "player": "Oybek Bozorov",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "M",
+      "points": 78,
+      "medianX": 72.0,
+      "medianY": 66.0
     }
   ]
 }
