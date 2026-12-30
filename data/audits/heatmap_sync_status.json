@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2026-12-29T09:55:26.848108+00:00",
+  "generatedAt": "2026-12-30T09:45:12.557595+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 739,
+  "totalCachedHeatmaps": 751,
   "savedSamples": [
     {
       "eventId": 14606867,
-      "playerId": 864192,
-      "player": "Rubén Sánchez",
-      "team": "FC OKMK",
+      "playerId": 1121169,
+      "player": "Khuisain Norchaev",
+      "team": "Nasaf Qarshi",
+      "broadPosition": "F",
+      "points": 42,
+      "medianX": 79.0,
+      "medianY": 45.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 1523726,
+      "player": "Abror Karimov",
+      "team": "FK Kokand 1912",
+      "broadPosition": "D",
+      "points": 96,
+      "medianX": 42.0,
+      "medianY": 26.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 1034616,
+      "player": "Jasur Yakubov",
+      "team": "FK Kokand 1912",
+      "broadPosition": "D",
+      "points": 92,
+      "medianX": 32.0,
+      "medianY": 48.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 887462,
+      "player": "Andro Giorgadze",
+      "team": "FK Kokand 1912",
+      "broadPosition": "D",
+      "points": 105,
+      "medianX": 45.0,
+      "medianY": 76.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 1109448,
+      "player": "Asliddin Toshtemirov",
+      "team": "FK Kokand 1912",
       "broadPosition": "M",
-      "points": 59,
+      "points": 76,
+      "medianX": 55.0,
+      "medianY": 16.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 832785,
+      "player": "Shohruh Gadoev",
+      "team": "FK Kokand 1912",
+      "broadPosition": "M",
+      "points": 44,
+      "medianX": 68.0,
+      "medianY": 67.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 1032799,
+      "player": "Mukhammadanas Khasanov",
+      "team": "FK Kokand 1912",
+      "broadPosition": "M",
+      "points": 51,
       "medianX": 66.0,
       "medianY": 52.0
     },
     {
-      "eventId": 14606867,
-      "playerId": 796349,
-      "player": "Khurshid Giyosov",
-      "team": "FC OKMK",
+      "eventId": 14606865,
+      "playerId": 898565,
+      "player": "Shota Gvazava",
+      "team": "FK Kokand 1912",
       "broadPosition": "M",
-      "points": 55,
-      "medianX": 69.0,
-      "medianY": 81.0
+      "points": 50,
+      "medianX": 53.0,
+      "medianY": 56.0
     },
     {
-      "eventId": 14606867,
-      "playerId": 1210114,
-      "player": "Aziz Kholmurodov",
-      "team": "FC OKMK",
+      "eventId": 14606865,
+      "playerId": 1115842,
+      "player": "Shahzod Akramov",
+      "team": "FK Kokand 1912",
+      "broadPosition": "M",
+      "points": 96,
+      "medianX": 55.0,
+      "medianY": 87.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 957905,
+      "player": "Klejdi Daci",
+      "team": "FK Kokand 1912",
       "broadPosition": "F",
-      "points": 55,
-      "medianX": 67.0,
-      "medianY": 48.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 1191887,
-      "player": "Zafarmurod Abdurakhmatov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "D",
-      "points": 63,
-      "medianX": 36.0,
-      "medianY": 19.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 893000,
-      "player": "Umarbek Eshmuradov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "D",
-      "points": 72,
-      "medianX": 34.0,
-      "medianY": 33.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 1000388,
-      "player": "Alibek Davronov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "D",
-      "points": 70,
-      "medianX": 36.0,
-      "medianY": 64.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 1014276,
-      "player": "Sherzod Nasrullaev",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "D",
-      "points": 75,
-      "medianX": 62.0,
-      "medianY": 86.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 1651894,
-      "player": "Sardorbek Bakhromov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 91,
-      "medianX": 45.0,
-      "medianY": 42.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 794333,
-      "player": "Sharof Mukhiddinov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 60,
-      "medianX": 62.0,
-      "medianY": 66.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 987106,
-      "player": "Adenis Shala",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 58,
-      "medianX": 75.0,
-      "medianY": 32.0
-    },
-    {
-      "eventId": 14606867,
-      "playerId": 76429,
-      "player": "Dragan Ceran",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 77,
+      "points": 11,
       "medianX": 69.0,
-      "medianY": 48.0
+      "medianY": 44.0
     },
     {
-      "eventId": 14606867,
-      "playerId": 963837,
-      "player": "Oybek Bozorov",
-      "team": "Nasaf Qarshi",
-      "broadPosition": "M",
-      "points": 78,
-      "medianX": 72.0,
-      "medianY": 66.0
+      "eventId": 14606865,
+      "playerId": 1432054,
+      "player": "Abdugafur Haydarov",
+      "team": "FK Kokand 1912",
+      "broadPosition": "F",
+      "points": 48,
+      "medianX": 73.0,
+      "medianY": 44.0
+    },
+    {
+      "eventId": 14606865,
+      "playerId": 1190695,
+      "player": "Mukhmmadbobur Muydinov",
+      "team": "Navbahor Namangan",
+      "broadPosition": "D",
+      "points": 73,
+      "medianX": 37.0,
+      "medianY": 16.0
     }
   ]
 }
