@@ -1,132 +1,132 @@
 {
-  "generatedAt": "2027-01-01T10:04:42.294642+00:00",
+  "generatedAt": "2027-01-02T09:30:44.831185+00:00",
   "status": "success",
   "failedResponsesThisRun": 0,
   "requestsMadeThisRun": 12,
   "heatmapsSavedThisRun": 12,
   "emptyResponsesThisRun": 0,
   "rateLimited": false,
-  "totalCachedHeatmaps": 775,
+  "totalCachedHeatmaps": 787,
   "savedSamples": [
     {
       "eventId": 14606864,
-      "playerId": 1881777,
-      "player": "Azizbek  Pirmukhamedov",
-      "team": "PFC Shurtan",
-      "broadPosition": "D",
-      "points": 87,
-      "medianX": 41.0,
-      "medianY": 84.0
+      "playerId": 785512,
+      "player": "Jamshid Iskandarov",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 85,
+      "medianX": 62.0,
+      "medianY": 26.0
     },
     {
       "eventId": 14606864,
-      "playerId": 2209432,
-      "player": "Islomjon Kenjaboev",
-      "team": "PFC Shurtan",
+      "playerId": 799181,
+      "player": "Jovan Đokić",
+      "team": "Neftchi Fergana",
       "broadPosition": "M",
-      "points": 56,
-      "medianX": 47.0,
-      "medianY": 29.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 1121180,
-      "player": "Abubakr Rizo Turdialiev",
-      "team": "PFC Shurtan",
-      "broadPosition": "M",
-      "points": 84,
-      "medianX": 46.0,
+      "points": 76,
+      "medianX": 45.0,
       "medianY": 49.0
     },
     {
       "eventId": 14606864,
-      "playerId": 1165679,
-      "player": "Mukhammadaziz Ibrakhimov",
-      "team": "PFC Shurtan",
+      "playerId": 793883,
+      "player": "Ikram Alibaev",
+      "team": "Neftchi Fergana",
       "broadPosition": "M",
+      "points": 107,
+      "medianX": 52.0,
+      "medianY": 49.0
+    },
+    {
+      "eventId": 14606864,
+      "playerId": 1066384,
+      "player": "Alisher Odilov",
+      "team": "Neftchi Fergana",
+      "broadPosition": "M",
+      "points": 40,
+      "medianX": 69.0,
+      "medianY": 77.0
+    },
+    {
+      "eventId": 14606864,
+      "playerId": 1116332,
+      "player": "Joel Kojo",
+      "team": "Neftchi Fergana",
+      "broadPosition": "F",
+      "points": 3,
+      "medianX": 57.0,
+      "medianY": 59.0
+    },
+    {
+      "eventId": 14606862,
+      "playerId": 858363,
+      "player": "Dušan Mijić",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 44,
+      "medianX": 25.0,
+      "medianY": 19.0
+    },
+    {
+      "eventId": 14606862,
+      "playerId": 787890,
+      "player": "Asror Gafurov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 42,
+      "medianX": 21.0,
+      "medianY": 35.0
+    },
+    {
+      "eventId": 14606862,
+      "playerId": 1034622,
+      "player": "Samandar Shukurullaev",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
+      "points": 31,
+      "medianX": 24.0,
+      "medianY": 41.0
+    },
+    {
+      "eventId": 14606862,
+      "playerId": 1121630,
+      "player": "Ilkhomzhon Vakhobov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "D",
       "points": 37,
-      "medianX": 53.0,
-      "medianY": 72.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 1034843,
-      "player": "Abror Toshkuziev",
-      "team": "PFC Shurtan",
-      "broadPosition": "F",
-      "points": 49,
-      "medianX": 74.0,
-      "medianY": 16.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 1121901,
-      "player": "Pulatkhozha Kholdorkhonov",
-      "team": "PFC Shurtan",
-      "broadPosition": "F",
-      "points": 49,
-      "medianX": 67.0,
-      "medianY": 53.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 1156418,
-      "player": "Temur Mamasidikov",
-      "team": "PFC Shurtan",
-      "broadPosition": "F",
-      "points": 29,
-      "medianX": 64.0,
+      "medianX": 25.0,
       "medianY": 69.0
     },
     {
-      "eventId": 14606864,
-      "playerId": 1000469,
-      "player": "Abrorbek Ismoilov",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 77,
-      "medianX": 64.0,
-      "medianY": 14.0
+      "eventId": 14606862,
+      "playerId": 2066412,
+      "player": "Shahzod  Turopov",
+      "team": "PFK Qizilqum",
+      "broadPosition": "M",
+      "points": 40,
+      "medianX": 36.0,
+      "medianY": 46.0
     },
     {
-      "eventId": 14606864,
-      "playerId": 155815,
-      "player": "Mukhsinjon Ubaydullaev",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 86,
-      "medianX": 42.0,
-      "medianY": 23.0
+      "eventId": 14606862,
+      "playerId": 153854,
+      "player": "Jaba Jigauri",
+      "team": "PFK Qizilqum",
+      "broadPosition": "M",
+      "points": 35,
+      "medianX": 61.0,
+      "medianY": 66.0
     },
     {
-      "eventId": 14606864,
-      "playerId": 907325,
-      "player": "Anvar Gofurov",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 74,
+      "eventId": 14606862,
+      "playerId": 1069704,
+      "player": "Fayzullo Jumankuziev",
+      "team": "PFK Qizilqum",
+      "broadPosition": "M",
+      "points": 33,
       "medianX": 28.0,
-      "medianY": 50.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 934494,
-      "player": "Bojan Ciger",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 81,
-      "medianX": 42.0,
-      "medianY": 79.0
-    },
-    {
-      "eventId": 14606864,
-      "playerId": 832251,
-      "player": "Kuvondik Ruziev",
-      "team": "Neftchi Fergana",
-      "broadPosition": "D",
-      "points": 65,
-      "medianX": 55.0,
-      "medianY": 91.0
+      "medianY": 84.0
     }
   ]
 }
